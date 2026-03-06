@@ -1,0 +1,507 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.89,0:00:03.89,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:00:03.93,0:00:06.14,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:00:06.18,0:00:07.60,Default,,0,0,0,,{\b1}[EXAMINEE 1]\NLook at that kid.{\b0}
+Dialogue: 1,0:00:07.64,0:00:09.69,Default,,0,0,0,,{\b1}Why's she taking\Nuniversity entrance exams?{\b0}
+Dialogue: 1,0:00:09.73,0:00:11.36,Default,,0,0,0,,{\b1}-Huh?\N-[EXAMINEE 2] Maybe she just{\b0}
+Dialogue: 1,0:00:11.40,0:00:12.86,Default,,0,0,0,,{\b1}looks young for her age.{\b0}
+Dialogue: 1,0:00:13.44,0:00:15.36,Default,,0,0,0,,{\b1}[footsteps approaching]{\b0}
+Dialogue: 1,0:00:15.65,0:00:18.99,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:35.80,0:00:36.92,Default,,0,0,0,,{\b1}[inhales]{\b0}
+Dialogue: 1,0:00:36.96,0:00:38.46,Default,,0,0,0,,{\b1}[EXAMINEE 3] [exhales]\NThis sucks.{\b0}
+Dialogue: 1,0:00:39.01,0:00:40.09,Default,,0,0,0,,{\b1}Uh!{\b0}
+Dialogue: 1,0:00:40.13,0:00:43.18,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:43.22,0:00:46.31,Default,,0,0,0,,{\b1}[clock ticking]{\b0}
+Dialogue: 1,0:00:55.73,0:00:57.19,Default,,0,0,0,,{\b1}[gasps]\NExcuse me.{\b0}
+Dialogue: 1,0:00:57.44,0:00:59.74,Default,,0,0,0,,{\b1}What are you doing?\NPlease, sit.{\b0}
+Dialogue: 1,0:01:01.24,0:01:02.53,Default,,0,0,0,,{\b1}[QUEEN]\NI'm already finished.{\b0}
+Dialogue: 1,0:01:02.70,0:01:04.41,Default,,0,0,0,,{\b1}Huh?\NHey!{\b0}
+Dialogue: 1,0:01:04.99,0:01:06.24,Default,,0,0,0,,{\b1}It's only been 30 minutes.{\b0}
+Dialogue: 1,0:01:06.28,0:01:07.66,Default,,0,0,0,,{\b1}-[door shuts]\N-You're sure you...?{\b0}
+Dialogue: 1,0:01:07.70,0:01:10.41,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:13.71,0:01:16.96,Default,,0,0,0,,{\b1}-[birds chirping]\N-[indistinct chatter]{\b0}
+Dialogue: 1,0:01:17.38,0:01:19.21,Default,,0,0,0,,{\b1}Uh?\N[chuckles]{\b0}
+Dialogue: 1,0:01:21.84,0:01:24.51,Default,,0,0,0,,{\b1}[LIU] What happened\Nto taking your time, kiddo?{\b0}
+Dialogue: 1,0:01:25.39,0:01:26.56,Default,,0,0,0,,{\b1}Why should I?{\b0}
+Dialogue: 1,0:01:26.81,0:01:28.47,Default,,0,0,0,,{\b1}I have two years to do this.{\b0}
+Dialogue: 1,0:01:28.51,0:01:29.81,Default,,0,0,0,,{\b1}[whirring]{\b0}
+Dialogue: 1,0:01:29.85,0:01:31.06,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:01:31.14,0:01:34.48,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:03:03.48,0:03:05.90,Default,,0,0,0,,{\b1}[cameras clicking]{\b0}
+Dialogue: 1,0:03:05.99,0:03:07.41,Default,,0,0,0,,{\b1}[DEAN]\NAt this time,{\b0}
+Dialogue: 1,0:03:07.45,0:03:10.07,Default,,0,0,0,,{\b1}we invite our valedictorian,\NLiu Yuwei,{\b0}
+Dialogue: 1,0:03:10.12,0:03:12.74,Default,,0,0,0,,{\b1}to the stage\Nto present her speech.{\b0}
+Dialogue: 1,0:03:13.16,0:03:15.41,Default,,0,0,0,,{\b1}This budding genius is also{\b0}
+Dialogue: 1,0:03:15.45,0:03:18.63,Default,,0,0,0,,{\b1}the youngest valedictorian\Nin school history.{\b0}
+Dialogue: 1,0:03:18.67,0:03:21.96,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:03:22.59,0:03:25.88,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:03:28.72,0:03:30.22,Default,,0,0,0,,{\b1}[QUEEN]\NGood afternoon.{\b0}
+Dialogue: 1,0:03:30.68,0:03:31.89,Default,,0,0,0,,{\b1}I'm sure the Dean's intentions{\b0}
+Dialogue: 1,0:03:31.93,0:03:33.93,Default,,0,0,0,,{\b1}in calling me a genius\Nwere kind,{\b0}
+Dialogue: 1,0:03:34.02,0:03:36.69,Default,,0,0,0,,{\b1}but I don't see the value\Nin such praise.{\b0}
+Dialogue: 1,0:03:37.31,0:03:38.60,Default,,0,0,0,,{\b1}In this world,{\b0}
+Dialogue: 1,0:03:38.85,0:03:40.10,Default,,0,0,0,,{\b1}the trust we need to succeed{\b0}
+Dialogue: 1,0:03:40.15,0:03:42.23,Default,,0,0,0,,{\b1}does come from\Nthe people around us.{\b0}
+Dialogue: 1,0:03:42.73,0:03:44.15,Default,,0,0,0,,{\b1}But more importantly,{\b0}
+Dialogue: 1,0:03:44.40,0:03:45.90,Default,,0,0,0,,{\b1}it comes from within.{\b0}
+Dialogue: 1,0:03:46.20,0:03:47.49,Default,,0,0,0,,{\b1}That's why...{\b0}
+Dialogue: 1,0:03:47.53,0:03:49.78,Default,,0,0,0,,{\b1}I set a goal\Nto graduate in two years.{\b0}
+Dialogue: 1,0:03:49.82,0:03:51.91,Default,,0,0,0,,{\b1}Not so they'd call me a genius.{\b0}
+Dialogue: 1,0:03:52.62,0:03:54.04,Default,,0,0,0,,{\b1}I have another goal.{\b0}
+Dialogue: 1,0:03:54.41,0:03:55.83,Default,,0,0,0,,{\b1}To trust myself,{\b0}
+Dialogue: 1,0:03:55.91,0:03:57.58,Default,,0,0,0,,{\b1}and change this world{\b0}
+Dialogue: 1,0:03:57.71,0:03:59.75,Default,,0,0,0,,{\b1}by becoming a hero!{\b0}
+Dialogue: 1,0:04:00.46,0:04:01.63,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:04:01.92,0:04:03.04,Default,,0,0,0,,{\b1}[snickers]{\b0}
+Dialogue: 1,0:04:03.34,0:04:06.55,Default,,0,0,0,,{\b1}[all laugh]{\b0}
+Dialogue: 1,0:04:07.22,0:04:09.26,Default,,0,0,0,,{\b1}Kids these days\Nare out of their minds!{\b0}
+Dialogue: 1,0:04:09.30,0:04:11.60,Default,,0,0,0,,{\b1}A little girl like that'll\Nnever be a hero.{\b0}
+Dialogue: 1,0:04:11.64,0:04:13.35,Default,,0,0,0,,{\b1}You think\Nshe'll try to become X?{\b0}
+Dialogue: 1,0:04:13.47,0:04:14.89,Default,,0,0,0,,{\b1}[BOTH]\NUh!{\b0}
+Dialogue: 1,0:04:14.93,0:04:16.60,Default,,0,0,0,,{\b1}What the hell?\NI wasn't done with that!{\b0}
+Dialogue: 1,0:04:16.68,0:04:18.56,Default,,0,0,0,,{\b1}[WAITRESS]\NLet the girl dream, will you?{\b0}
+Dialogue: 1,0:04:18.60,0:04:20.31,Default,,0,0,0,,{\b1}'Least she's out there\Ndoing something!{\b0}
+Dialogue: 1,0:04:20.35,0:04:21.52,Default,,0,0,0,,{\b1}What are you doing?{\b0}
+Dialogue: 1,0:04:21.56,0:04:23.11,Default,,0,0,0,,{\b1}I refuse to listen\Nto you losers{\b0}
+Dialogue: 1,0:04:23.15,0:04:25.40,Default,,0,0,0,,{\b1}until you stop day drinking\Nand go get jobs,{\b0}
+Dialogue: 1,0:04:25.44,0:04:26.82,Default,,0,0,0,,{\b1}so pay your tab and leave!{\b0}
+Dialogue: 1,0:04:27.03,0:04:28.32,Default,,0,0,0,,{\b1}[CUSTOMER] [scoffs]\NThis is crap.{\b0}
+Dialogue: 1,0:04:28.36,0:04:29.57,Default,,0,0,0,,{\b1}[QUEEN]\NTwenty-eight have passed{\b0}
+Dialogue: 1,0:04:29.61,0:04:31.53,Default,,0,0,0,,{\b1}since\Nthe Fall of Dawn incident.{\b0}
+Dialogue: 1,0:04:31.74,0:04:33.66,Default,,0,0,0,,{\b1}We give our heroes power.{\b0}
+Dialogue: 1,0:04:33.87,0:04:36.25,Default,,0,0,0,,{\b1}In turn,\Nwe suffer the consequences{\b0}
+Dialogue: 1,0:04:36.28,0:04:37.83,Default,,0,0,0,,{\b1}of their endless conflicts,{\b0}
+Dialogue: 1,0:04:37.87,0:04:40.87,Default,,0,0,0,,{\b1}and witness the unimaginable\Ndisasters they cause.{\b0}
+Dialogue: 1,0:04:41.92,0:04:43.04,Default,,0,0,0,,{\b1}The Commission has tried{\b0}
+Dialogue: 1,0:04:43.08,0:04:44.88,Default,,0,0,0,,{\b1}to control\Ntheir heroes' affairs,{\b0}
+Dialogue: 1,0:04:44.92,0:04:46.80,Default,,0,0,0,,{\b1}but their solutions don't last.{\b0}
+Dialogue: 1,0:04:47.26,0:04:48.80,Default,,0,0,0,,{\b1}What they fail to recognize{\b0}
+Dialogue: 1,0:04:48.84,0:04:51.47,Default,,0,0,0,,{\b1}is that heroes are forged\Nby the will of the people.{\b0}
+Dialogue: 1,0:04:51.72,0:04:54.55,Default,,0,0,0,,{\b1}And the will of the people\Nisn't easy to regulate.{\b0}
+Dialogue: 1,0:04:54.76,0:04:56.43,Default,,0,0,0,,{\b1}We need better guidance.{\b0}
+Dialogue: 1,0:04:56.47,0:04:58.43,Default,,0,0,0,,{\b1}Only then can we achieve order.{\b0}
+Dialogue: 1,0:04:58.52,0:05:00.98,Default,,0,0,0,,{\b1}This is why I want to become X.{\b0}
+Dialogue: 1,0:05:01.52,0:05:04.15,Default,,0,0,0,,{\b1}I will guide this world\Ntoward the order it deserves.{\b0}
+Dialogue: 1,0:05:04.31,0:05:07.65,Default,,0,0,0,,{\b1}As X, finding peace\Nshall be my platform.{\b0}
+Dialogue: 1,0:05:07.78,0:05:09.03,Default,,0,0,0,,{\b1}I'll abolish Trust,{\b0}
+Dialogue: 1,0:05:09.07,0:05:10.99,Default,,0,0,0,,{\b1}the system that\Nno longer serves us.{\b0}
+Dialogue: 1,0:05:11.32,0:05:13.62,Default,,0,0,0,,{\b1}And greatness will\Nrise from its ashes.{\b0}
+Dialogue: 1,0:05:13.66,0:05:14.74,Default,,0,0,0,,{\b1}Then,{\b0}
+Dialogue: 1,0:05:14.78,0:05:16.49,Default,,0,0,0,,{\b1}I'll usher in that greatness,{\b0}
+Dialogue: 1,0:05:16.62,0:05:18.41,Default,,0,0,0,,{\b1}and vanquish chaos for good!{\b0}
+Dialogue: 1,0:05:19.00,0:05:21.37,Default,,0,0,0,,{\b1}I will be the hero\Nwho creates order!{\b0}
+Dialogue: 1,0:05:21.54,0:05:23.75,Default,,0,0,0,,{\b1}So, she had the guts to say it.{\b0}
+Dialogue: 1,0:05:24.71,0:05:26.46,Default,,0,0,0,,{\b1}Liu Zhen's always\Nbeen a dreamer.{\b0}
+Dialogue: 1,0:05:26.67,0:05:29.21,Default,,0,0,0,,{\b1}And now, looks like\Nhis daughter's even worse.{\b0}
+Dialogue: 1,0:05:29.34,0:05:31.51,Default,,0,0,0,,{\b1}You shouldn't\Nunderestimate that girl.{\b0}
+Dialogue: 1,0:05:32.05,0:05:34.47,Default,,0,0,0,,{\b1}It's always\Nthe daring types like her{\b0}
+Dialogue: 1,0:05:34.51,0:05:37.31,Default,,0,0,0,,{\b1}who are the best at grabbing\Nthe public's attention.{\b0}
+Dialogue: 1,0:05:38.51,0:05:40.39,Default,,0,0,0,,{\b1}[KEN]\NBut, sir, you don't mean to...{\b0}
+Dialogue: 1,0:05:40.60,0:05:41.89,Default,,0,0,0,,{\b1}Please, just hold on.{\b0}
+Dialogue: 1,0:05:42.10,0:05:44.56,Default,,0,0,0,,{\b1}[sighs]\NWe've received new data.{\b0}
+Dialogue: 1,0:05:45.02,0:05:47.32,Default,,0,0,0,,{\b1}And the tension\Nbetween the sexes is high.{\b0}
+Dialogue: 1,0:05:47.36,0:05:49.69,Default,,0,0,0,,{\b1}It's the Matchstick\Nand Blazing Fire scandal.{\b0}
+Dialogue: 1,0:05:50.07,0:05:52.53,Default,,0,0,0,,{\b1}Giving her the spotlight now\Nis too risky.{\b0}
+Dialogue: 1,0:05:52.82,0:05:55.32,Default,,0,0,0,,{\b1}I wouldn't put my eggs\Nin one basket.{\b0}
+Dialogue: 1,0:05:56.28,0:05:58.99,Default,,0,0,0,,{\b1}But I do foresee\Na wave of female heroes.{\b0}
+Dialogue: 1,0:05:59.33,0:06:01.54,Default,,0,0,0,,{\b1}And she will lead the charge.{\b0}
+Dialogue: 1,0:06:01.91,0:06:03.04,Default,,0,0,0,,{\b1}For us,{\b0}
+Dialogue: 1,0:06:03.29,0:06:05.08,Default,,0,0,0,,{\b1}X represents our yearning.{\b0}
+Dialogue: 1,0:06:05.83,0:06:08.96,Default,,0,0,0,,{\b1}It is a symbol of mankind's\Nlimitless potential!{\b0}
+Dialogue: 1,0:06:09.25,0:06:10.55,Default,,0,0,0,,{\b1}One day...{\b0}
+Dialogue: 1,0:06:11.17,0:06:13.30,Default,,0,0,0,,{\b1}I shall wear it as my crown!{\b0}
+Dialogue: 1,0:06:14.09,0:06:16.97,Default,,0,0,0,,{\b1}Today, this year's\NHAC University valedictorian{\b0}
+Dialogue: 1,0:06:17.01,0:06:18.47,Default,,0,0,0,,{\b1}captured the hearts\Nof thousands{\b0}
+Dialogue: 1,0:06:18.51,0:06:21.10,Default,,0,0,0,,{\b1}with her graduation speech,\Nat just 14.{\b0}
+Dialogue: 1,0:06:21.27,0:06:23.85,Default,,0,0,0,,{\b1}Many are calling\Nthe young girl Hero Queen.{\b0}
+Dialogue: 1,0:06:24.39,0:06:26.69,Default,,0,0,0,,{\b1}Women usually shy away\Nfrom the hero lifestyle,{\b0}
+Dialogue: 1,0:06:26.73,0:06:28.15,Default,,0,0,0,,{\b1}but it seems\Nshe's inspired them.{\b0}
+Dialogue: 1,0:06:28.19,0:06:30.07,Default,,0,0,0,,{\b1}[chuckles]\NYou know...{\b0}
+Dialogue: 1,0:06:30.15,0:06:31.53,Default,,0,0,0,,{\b1}if my math is correct,{\b0}
+Dialogue: 1,0:06:31.65,0:06:33.07,Default,,0,0,0,,{\b1}it's been two decades{\b0}
+Dialogue: 1,0:06:33.11,0:06:35.86,Default,,0,0,0,,{\b1}since we last saw a woman\Ntake the rank of X.{\b0}
+Dialogue: 1,0:06:35.91,0:06:37.78,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:06:37.82,0:06:40.62,Default,,0,0,0,,{\b1}After that speech, the public\Nhas fallen in love with Queen.{\b0}
+Dialogue: 1,0:06:40.66,0:06:42.95,Default,,0,0,0,,{\b1}And apparently,\Nso has the industry!{\b0}
+Dialogue: 1,0:06:43.04,0:06:45.58,Default,,0,0,0,,{\b1}She just signed on with DOS\Nto take her crown!{\b0}
+Dialogue: 1,0:06:45.62,0:06:46.96,Default,,0,0,0,,{\b1}We're very honored to have{\b0}
+Dialogue: 1,0:06:47.00,0:06:49.67,Default,,0,0,0,,{\b1}DOS's highest-ranking\Nfemale hero, Bowa,{\b0}
+Dialogue: 1,0:06:49.71,0:06:50.80,Default,,0,0,0,,{\b1}joining us today.{\b0}
+Dialogue: 1,0:06:50.88,0:06:52.34,Default,,0,0,0,,{\b1}She'll be sharing\Nabout her life,{\b0}
+Dialogue: 1,0:06:52.42,0:06:54.80,Default,,0,0,0,,{\b1}and how becoming a hero\Nhas changed it.{\b0}
+Dialogue: 1,0:06:57.05,0:06:58.47,Default,,0,0,0,,{\b1}[MALE STUDIO HOST 11A]\NBowa has always been hailed{\b0}
+Dialogue: 1,0:06:58.51,0:07:01.18,Default,,0,0,0,,{\b1}as the perfect mix\Nof power and beauty.{\b0}
+Dialogue: 1,0:07:01.64,0:07:02.68,Default,,0,0,0,,{\b1}[camera shutters]{\b0}
+Dialogue: 1,0:07:03.14,0:07:05.56,Default,,0,0,0,,{\b1}And since her big\Nmagazine article came out,{\b0}
+Dialogue: 1,0:07:05.60,0:07:07.60,Default,,0,0,0,,{\b1}her fanbase has exploded.{\b0}
+Dialogue: 1,0:07:07.69,0:07:10.11,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:07:10.23,0:07:13.57,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:14.49,0:07:16.28,Default,,0,0,0,,{\b1}Queen's speech was\Na game changer{\b0}
+Dialogue: 1,0:07:16.32,0:07:17.70,Default,,0,0,0,,{\b1}for female heroes.{\b0}
+Dialogue: 1,0:07:17.91,0:07:21.16,Default,,0,0,0,,{\b1}And now, Bowa is\Nin the running for the top ten.{\b0}
+Dialogue: 1,0:07:22.12,0:07:24.79,Default,,0,0,0,,{\b1}[horn blows]{\b0}
+Dialogue: 1,0:07:26.12,0:07:29.46,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:43.51,0:07:45.02,Default,,0,0,0,,{\b1}[JOHNNY]\NHmm.{\b0}
+Dialogue: 1,0:07:45.89,0:07:48.69,Default,,0,0,0,,{\b1}Why are all the hero ads\Njam-packed with chicks?{\b0}
+Dialogue: 1,0:07:49.06,0:07:50.27,Default,,0,0,0,,{\b1}[yawns]{\b0}
+Dialogue: 1,0:07:50.56,0:07:52.65,Default,,0,0,0,,{\b1}Well, there have been\Nmore missions recently,{\b0}
+Dialogue: 1,0:07:52.69,0:07:53.82,Default,,0,0,0,,{\b1}so who cares?{\b0}
+Dialogue: 1,0:07:53.94,0:07:55.86,Default,,0,0,0,,{\b1}Let's game!\NCome on, Big Johnny!{\b0}
+Dialogue: 1,0:07:56.24,0:07:58.78,Default,,0,0,0,,{\b1}[REPORTER 1] Following the rise\Nof Queen and Bowa,{\b0}
+Dialogue: 1,0:07:58.82,0:08:00.03,Default,,0,0,0,,{\b1}more and more women are{\b0}
+Dialogue: 1,0:08:00.07,0:08:01.95,Default,,0,0,0,,{\b1}entering into\Nthe hero profession.{\b0}
+Dialogue: 1,0:08:02.16,0:08:04.03,Default,,0,0,0,,{\b1}[REPORTER 2]\NDOS has taken to this shift{\b0}
+Dialogue: 1,0:08:04.08,0:08:06.62,Default,,0,0,0,,{\b1}and resolved\Ntheir bad blood with MG.{\b0}
+Dialogue: 1,0:08:06.66,0:08:09.71,Default,,0,0,0,,{\b1}They are once again the top\Nhero management company.{\b0}
+Dialogue: 1,0:08:10.13,0:08:13.46,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:14.67,0:08:16.42,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:16.76,0:08:18.30,Default,,0,0,0,,{\b1}[COMMENTATOR]\NWelcome to the 16th{\b0}
+Dialogue: 1,0:08:18.34,0:08:21.01,Default,,0,0,0,,{\b1}Hero Affairs Commission\NRanking Tournament!{\b0}
+Dialogue: 1,0:08:21.05,0:08:24.26,Default,,0,0,0,,{\b1}Our first challenger is\Na superstar on the rise,{\b0}
+Dialogue: 1,0:08:24.31,0:08:25.47,Default,,0,0,0,,{\b1}Bowa!{\b0}
+Dialogue: 1,0:08:26.06,0:08:28.35,Default,,0,0,0,,{\b1}[COMMENTATOR] And here\Nto face her is last year's X.{\b0}
+Dialogue: 1,0:08:28.39,0:08:31.48,Default,,0,0,0,,{\b1}The man who puts a grin\Non everyone's faces.{\b0}
+Dialogue: 1,0:08:31.52,0:08:34.27,Default,,0,0,0,,{\b1}Smile!{\b0}
+Dialogue: 1,0:08:35.61,0:08:38.94,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:39.57,0:08:40.90,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:08:42.53,0:08:43.78,Default,,0,0,0,,{\b1}[Bowa exhales]{\b0}
+Dialogue: 1,0:08:43.99,0:08:45.28,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:08:45.74,0:08:46.91,Default,,0,0,0,,{\b1}[clanking]{\b0}
+Dialogue: 1,0:08:47.08,0:08:48.54,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:08:49.16,0:08:50.41,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:08:50.87,0:08:51.96,Default,,0,0,0,,{\b1}-[thuds]\N-[groans]{\b0}
+Dialogue: 1,0:08:52.00,0:08:53.29,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:08:54.63,0:08:55.84,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:08:55.92,0:08:59.26,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:00.42,0:09:02.05,Default,,0,0,0,,{\b1}[crackles]{\b0}
+Dialogue: 1,0:09:04.05,0:09:05.35,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:09:05.39,0:09:07.43,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:09:10.48,0:09:11.98,Default,,0,0,0,,{\b1}[screams]{\b0}
+Dialogue: 1,0:09:12.23,0:09:13.56,Default,,0,0,0,,{\b1}[yells]{\b0}
+Dialogue: 1,0:09:17.90,0:09:19.24,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:09:21.24,0:09:24.41,Default,,0,0,0,,{\b1}[grunting]{\b0}
+Dialogue: 1,0:09:24.66,0:09:26.33,Default,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:09:27.45,0:09:28.91,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:09:30.08,0:09:31.62,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:09:32.33,0:09:33.54,Default,,0,0,0,,{\b1}[screams]{\b0}
+Dialogue: 1,0:09:33.58,0:09:36.54,Default,,0,0,0,,{\b1}[loud rumbling]{\b0}
+Dialogue: 1,0:09:39.76,0:09:41.59,Default,,0,0,0,,{\b1}-Uh!\N-[yelling]{\b0}
+Dialogue: 1,0:09:41.72,0:09:43.18,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:09:43.55,0:09:45.01,Default,,0,0,0,,{\b1}[pants]{\b0}
+Dialogue: 1,0:09:48.14,0:09:49.52,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:09:50.89,0:09:52.18,Default,,0,0,0,,{\b1}[screams]{\b0}
+Dialogue: 1,0:09:53.31,0:09:56.61,Default,,0,0,0,,{\b1}[loud rumbling]{\b0}
+Dialogue: 1,0:10:00.03,0:10:01.61,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:10:01.69,0:10:04.32,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:04.36,0:10:06.37,Default,,0,0,0,,{\b1}-[stalker growls]\N-Go away!{\b0}
+Dialogue: 1,0:10:09.03,0:10:10.62,Default,,0,0,0,,{\b1}[QUEEN]\NBegone, pest.{\b0}
+Dialogue: 1,0:10:11.29,0:10:13.00,Default,,0,0,0,,{\b1}[stalker growls]{\b0}
+Dialogue: 1,0:10:13.04,0:10:14.54,Default,,0,0,0,,{\b1}Leave her alone.{\b0}
+Dialogue: 1,0:10:18.25,0:10:19.38,Default,,0,0,0,,{\b1}[student yells]{\b0}
+Dialogue: 1,0:10:19.42,0:10:20.80,Default,,0,0,0,,{\b1}[screams]{\b0}
+Dialogue: 1,0:10:25.72,0:10:26.97,Default,,0,0,0,,{\b1}Up.{\b0}
+Dialogue: 1,0:10:27.01,0:10:28.72,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:28.85,0:10:32.18,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:34.94,0:10:37.48,Default,,0,0,0,,{\b1}[COMMENTATOR] After a truly\Nspectacular battle,{\b0}
+Dialogue: 1,0:10:37.61,0:10:40.69,Default,,0,0,0,,{\b1}the hero who will be named\Nthis year's X is...{\b0}
+Dialogue: 1,0:10:41.07,0:10:44.24,Default,,0,0,0,,{\b1}-Bowa!\N-[thuds]{\b0}
+Dialogue: 1,0:10:44.61,0:10:47.95,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:48.78,0:10:50.16,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:10:50.45,0:10:53.29,Default,,0,0,0,,{\b1}[breathing shakily]{\b0}
+Dialogue: 1,0:10:54.21,0:10:55.33,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:10:55.46,0:10:57.50,Default,,0,0,0,,{\b1}Amazing!\NYour golf game keeps{\b0}
+Dialogue: 1,0:10:57.54,0:10:58.96,Default,,0,0,0,,{\b1}getting better and better!{\b0}
+Dialogue: 1,0:10:59.00,0:11:00.59,Default,,0,0,0,,{\b1}Have you been practicing\Nsome new technique?{\b0}
+Dialogue: 1,0:11:00.63,0:11:02.63,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:11:02.67,0:11:04.01,Default,,0,0,0,,{\b1}When you want something,{\b0}
+Dialogue: 1,0:11:04.05,0:11:05.97,Default,,0,0,0,,{\b1}your determination must\Noutweigh your skill.{\b0}
+Dialogue: 1,0:11:06.01,0:11:09.26,Default,,0,0,0,,{\b1}[crowd cheering]{\b0}
+Dialogue: 1,0:11:13.22,0:11:15.89,Default,,0,0,0,,{\b1}[MICKY]\NCongratulations to my ladies.{\b0}
+Dialogue: 1,0:11:16.14,0:11:19.94,Default,,0,0,0,,{\b1}One fulfilled her dream\Nof reaching the top ten by 18.{\b0}
+Dialogue: 1,0:11:20.11,0:11:22.82,Default,,0,0,0,,{\b1}And one became\Nthe second female X.{\b0}
+Dialogue: 1,0:11:22.90,0:11:24.44,Default,,0,0,0,,{\b1}Do I forgive MG?{\b0}
+Dialogue: 1,0:11:24.69,0:11:26.74,Default,,0,0,0,,{\b1}No, they've cost me\Nfar too much.{\b0}
+Dialogue: 1,0:11:26.99,0:11:30.24,Default,,0,0,0,,{\b1}But seeing their name\Nbelow ours does spark joy.{\b0}
+Dialogue: 1,0:11:30.66,0:11:32.99,Default,,0,0,0,,{\b1}And I know\Nwho to thank for that.{\b0}
+Dialogue: 1,0:11:33.16,0:11:35.83,Default,,0,0,0,,{\b1}You.\NOur rising star.{\b0}
+Dialogue: 1,0:11:36.41,0:11:38.42,Default,,0,0,0,,{\b1}You've brought miracles to DOS,{\b0}
+Dialogue: 1,0:11:38.46,0:11:41.54,Default,,0,0,0,,{\b1}and breathed confidence\Ninto your entire sex.{\b0}
+Dialogue: 1,0:11:41.96,0:11:43.05,Default,,0,0,0,,{\b1}[Micky sighs]{\b0}
+Dialogue: 1,0:11:43.09,0:11:44.88,Default,,0,0,0,,{\b1}How lucky you are, Bowa.{\b0}
+Dialogue: 1,0:11:45.17,0:11:47.01,Default,,0,0,0,,{\b1}Your success never\Nwould've happened{\b0}
+Dialogue: 1,0:11:47.05,0:11:48.34,Default,,0,0,0,,{\b1}without her speech.{\b0}
+Dialogue: 1,0:11:48.51,0:11:51.68,Default,,0,0,0,,{\b1}So, go on, say thank you\Nto your hero sister.{\b0}
+Dialogue: 1,0:11:53.43,0:11:54.81,Default,,0,0,0,,{\b1}If you're suggesting{\b0}
+Dialogue: 1,0:11:54.85,0:11:56.64,Default,,0,0,0,,{\b1}I should let her\Nwin next year, forget it.{\b0}
+Dialogue: 1,0:11:56.93,0:11:59.02,Default,,0,0,0,,{\b1}X is my title, I earned it.{\b0}
+Dialogue: 1,0:11:59.23,0:12:01.90,Default,,0,0,0,,{\b1}Her giving me a trust bump\Ndoesn't change that.{\b0}
+Dialogue: 1,0:12:02.15,0:12:03.52,Default,,0,0,0,,{\b1}She helped hold the ladder,{\b0}
+Dialogue: 1,0:12:03.57,0:12:05.36,Default,,0,0,0,,{\b1}but I'm the one\Nwho made the climb.{\b0}
+Dialogue: 1,0:12:05.40,0:12:07.03,Default,,0,0,0,,{\b1}You "made the climb."{\b0}
+Dialogue: 1,0:12:07.07,0:12:08.86,Default,,0,0,0,,{\b1}Because I chose you to.{\b0}
+Dialogue: 1,0:12:09.41,0:12:11.87,Default,,0,0,0,,{\b1}And I remember every rung\Nyou stepped on{\b0}
+Dialogue: 1,0:12:11.91,0:12:13.16,Default,,0,0,0,,{\b1}as you rose to the top.{\b0}
+Dialogue: 1,0:12:13.20,0:12:14.33,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:12:14.37,0:12:15.58,Default,,0,0,0,,{\b1}[QUEEN]\NStop threatening her.{\b0}
+Dialogue: 1,0:12:16.12,0:12:17.79,Default,,0,0,0,,{\b1}I don't need anyone's help.{\b0}
+Dialogue: 1,0:12:18.37,0:12:20.29,Default,,0,0,0,,{\b1}I'll win the title of X myself.{\b0}
+Dialogue: 1,0:12:21.08,0:12:23.00,Default,,0,0,0,,{\b1}[chuckles softly]\NYou misunderstand me.{\b0}
+Dialogue: 1,0:12:23.63,0:12:26.55,Default,,0,0,0,,{\b1}I just want you to remember\Nwe're all part of a family.{\b0}
+Dialogue: 1,0:12:26.80,0:12:29.68,Default,,0,0,0,,{\b1}A win for one of us\Nis a win for all of us.{\b0}
+Dialogue: 1,0:12:30.47,0:12:32.51,Default,,0,0,0,,{\b1}[QUEEN]\NThis family is fiction.{\b0}
+Dialogue: 1,0:12:33.22,0:12:34.60,Default,,0,0,0,,{\b1}There is one X.{\b0}
+Dialogue: 1,0:12:34.93,0:12:36.31,Default,,0,0,0,,{\b1}That's a fact.{\b0}
+Dialogue: 1,0:12:37.06,0:12:39.77,Default,,0,0,0,,{\b1}[door slides open]{\b0}
+Dialogue: 1,0:12:42.11,0:12:43.40,Default,,0,0,0,,{\b1}[chuckles softly]{\b0}
+Dialogue: 1,0:12:54.74,0:12:55.99,Default,,0,0,0,,{\b1}[BOWA]\NHey, you.{\b0}
+Dialogue: 1,0:12:56.45,0:12:58.83,Default,,0,0,0,,{\b1}Heard Micky spent a fortune\Non your speech.{\b0}
+Dialogue: 1,0:12:58.87,0:13:00.46,Default,,0,0,0,,{\b1}Now, I don't know\Nif you're his cousin,{\b0}
+Dialogue: 1,0:13:00.50,0:13:02.38,Default,,0,0,0,,{\b1}or you're screwing him,\Nor what.{\b0}
+Dialogue: 1,0:13:02.88,0:13:04.92,Default,,0,0,0,,{\b1}But I've got a news\Nflash for you.{\b0}
+Dialogue: 1,0:13:05.00,0:13:07.05,Default,,0,0,0,,{\b1}Pretty words don't\Nmake you a hero.{\b0}
+Dialogue: 1,0:13:07.42,0:13:08.76,Default,,0,0,0,,{\b1}Believe me, I know.{\b0}
+Dialogue: 1,0:13:09.05,0:13:10.51,Default,,0,0,0,,{\b1}That's why I'm changing things.{\b0}
+Dialogue: 1,0:13:11.01,0:13:13.34,Default,,0,0,0,,{\b1}If pretty words\Ncould solve problems,{\b0}
+Dialogue: 1,0:13:13.64,0:13:14.97,Default,,0,0,0,,{\b1}fools like you...{\b0}
+Dialogue: 1,0:13:15.22,0:13:17.43,Default,,0,0,0,,{\b1}wouldn't eat up\Nso much of my time.{\b0}
+Dialogue: 1,0:13:19.35,0:13:21.60,Default,,0,0,0,,{\b1}[BOWA] Don't you talk to me\Nlike you're above it all!{\b0}
+Dialogue: 1,0:13:21.73,0:13:23.06,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:13:23.90,0:13:25.06,Default,,0,0,0,,{\b1}Stand back.{\b0}
+Dialogue: 1,0:13:25.11,0:13:26.65,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:27.69,0:13:30.94,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:13:32.40,0:13:33.45,Default,,0,0,0,,{\b1}Stop it.{\b0}
+Dialogue: 1,0:13:33.86,0:13:36.16,Default,,0,0,0,,{\b1}My time is\Ntoo valuable for this.{\b0}
+Dialogue: 1,0:13:36.62,0:13:38.29,Default,,0,0,0,,{\b1}Pretentious bitch!{\b0}
+Dialogue: 1,0:13:38.33,0:13:40.16,Default,,0,0,0,,{\b1}I'm gonna kill you!{\b0}
+Dialogue: 1,0:13:41.58,0:13:43.83,Default,,0,0,0,,{\b1}[meows]{\b0}
+Dialogue: 1,0:13:44.17,0:13:45.71,Default,,0,0,0,,{\b1}[both gasp]{\b0}
+Dialogue: 1,0:13:47.21,0:13:48.42,Default,,0,0,0,,{\b1}So sorry, ladies!{\b0}
+Dialogue: 1,0:13:48.46,0:13:49.46,Default,,0,0,0,,{\b1}Stop, Big Johnny!{\b0}
+Dialogue: 1,0:13:49.51,0:13:51.17,Default,,0,0,0,,{\b1}C'mon, you're killing me here!{\b0}
+Dialogue: 1,0:13:53.01,0:13:54.72,Default,,0,0,0,,{\b1}[BOWA]\NSee you at the ranking.{\b0}
+Dialogue: 1,0:13:55.09,0:13:56.39,Default,,0,0,0,,{\b1}[Queen sighs]{\b0}
+Dialogue: 1,0:13:56.43,0:13:57.97,Default,,0,0,0,,{\b1}[QUEEN] I almost\Nlet her break my rules.{\b0}
+Dialogue: 1,0:13:58.26,0:14:00.73,Default,,0,0,0,,{\b1}Heyo! I'm sorry\Nabout the interruption!{\b0}
+Dialogue: 1,0:14:01.27,0:14:02.98,Default,,0,0,0,,{\b1}I hope we didn't\Ncut your convo short.{\b0}
+Dialogue: 1,0:14:03.02,0:14:04.19,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:14:04.31,0:14:05.98,Default,,0,0,0,,{\b1}Are you done being a rascal?{\b0}
+Dialogue: 1,0:14:06.02,0:14:08.06,Default,,0,0,0,,{\b1}Tell the nice lady\Nyou're sorry!{\b0}
+Dialogue: 1,0:14:08.19,0:14:09.82,Default,,0,0,0,,{\b1}-[squealing]\N-[QUEEN] No need.{\b0}
+Dialogue: 1,0:14:11.69,0:14:12.99,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:13.11,0:14:14.15,Default,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:14:14.28,0:14:15.37,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:14:15.62,0:14:16.91,Default,,0,0,0,,{\b1}[QUEEN]\NWhat's this?{\b0}
+Dialogue: 1,0:14:17.33,0:14:18.83,Default,,0,0,0,,{\b1}I've lost control.{\b0}
+Dialogue: 1,0:14:18.87,0:14:20.29,Default,,0,0,0,,{\b1}I can't turn away.{\b0}
+Dialogue: 1,0:14:20.33,0:14:22.12,Default,,0,0,0,,{\b1}'Sup?\NI'm Little Johnny!{\b0}
+Dialogue: 1,0:14:22.16,0:14:24.96,Default,,0,0,0,,{\b1}And not to brag,\Nbut ya boy's rank 15!{\b0}
+Dialogue: 1,0:14:25.42,0:14:27.04,Default,,0,0,0,,{\b1}And you must be...{\b0}
+Dialogue: 1,0:14:27.08,0:14:27.96,Default,,0,0,0,,{\b1}-the legendary Queen!\N-[QUEEN] How is this happening?{\b0}
+Dialogue: 1,0:14:28.46,0:14:30.00,Default,,0,0,0,,{\b1}I don't understand.{\b0}
+Dialogue: 1,0:14:30.42,0:14:32.05,Default,,0,0,0,,{\b1}I can't stop looking.{\b0}
+Dialogue: 1,0:14:32.55,0:14:35.55,Default,,0,0,0,,{\b1}Its power is too strong.{\b0}
+Dialogue: 1,0:14:35.93,0:14:37.93,Default,,0,0,0,,{\b1}It's too cute!{\b0}
+Dialogue: 1,0:14:37.97,0:14:39.39,Default,,0,0,0,,{\b1}[JOHNNY]\NOh, right!{\b0}
+Dialogue: 1,0:14:39.43,0:14:42.35,Default,,0,0,0,,{\b1}Intros, duh!\NThis is my son, Big Johnny!{\b0}
+Dialogue: 1,0:14:42.39,0:14:43.98,Default,,0,0,0,,{\b1}-Your son?\N-[JOHNNY] Here!{\b0}
+Dialogue: 1,0:14:44.06,0:14:45.60,Default,,0,0,0,,{\b1}Give him a pet!{\b0}
+Dialogue: 1,0:14:45.64,0:14:47.61,Default,,0,0,0,,{\b1}My little man's a real sweetie,\Nhe won't bite ya!{\b0}
+Dialogue: 1,0:14:49.94,0:14:51.74,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:14:52.57,0:14:54.94,Default,,0,0,0,,{\b1}[JOHNNY] Hey!\NDon't lick her, dude!{\b0}
+Dialogue: 1,0:14:55.53,0:14:57.53,Default,,0,0,0,,{\b1}Uh...{\b0}
+Dialogue: 1,0:14:57.99,0:15:00.24,Default,,0,0,0,,{\b1}[squealing]{\b0}
+Dialogue: 1,0:15:01.20,0:15:02.12,Default,,0,0,0,,{\b1}So soft.{\b0}
+Dialogue: 1,0:15:02.16,0:15:04.00,Default,,0,0,0,,{\b1}[chuckles]\NI know.{\b0}
+Dialogue: 1,0:15:04.04,0:15:05.58,Default,,0,0,0,,{\b1}He seems to really like you!{\b0}
+Dialogue: 1,0:15:05.79,0:15:06.91,Default,,0,0,0,,{\b1}Hey, are you busy?{\b0}
+Dialogue: 1,0:15:07.12,0:15:08.79,Default,,0,0,0,,{\b1}Wanna hang out\Non our floor with us?{\b0}
+Dialogue: 1,0:15:09.25,0:15:11.25,Default,,0,0,0,,{\b1}-[QUEEN] Sure.\N-[JOHNNY] Yay! Let's go!{\b0}
+Dialogue: 1,0:15:11.42,0:15:13.42,Default,,0,0,0,,{\b1}Oh, wow, he loves you!{\b0}
+Dialogue: 1,0:15:13.88,0:15:15.13,Default,,0,0,0,,{\b1}You hold onto him for a bit.{\b0}
+Dialogue: 1,0:15:15.34,0:15:17.47,Default,,0,0,0,,{\b1}So, are you officially\Nmoved into the tower?{\b0}
+Dialogue: 1,0:15:17.51,0:15:19.18,Default,,0,0,0,,{\b1}-[QUEEN] Yes.\N-[JOHNNY] Awesome!{\b0}
+Dialogue: 1,0:15:19.39,0:15:21.05,Default,,0,0,0,,{\b1}[chuckles]\NThat makes us neighbors!{\b0}
+Dialogue: 1,0:15:21.26,0:15:22.77,Default,,0,0,0,,{\b1}Drop by whenevs, okay?{\b0}
+Dialogue: 1,0:15:23.73,0:15:26.06,Default,,0,0,0,,{\b1}With FO-MO altering\Nthe way we interact,{\b0}
+Dialogue: 1,0:15:26.10,0:15:29.81,Default,,0,0,0,,{\b1}as of late, DOS has empowered\Nwomen to take center stage.{\b0}
+Dialogue: 1,0:15:30.36,0:15:32.82,Default,,0,0,0,,{\b1}Thanks to this trend,\Nheroines are thriving.{\b0}
+Dialogue: 1,0:15:33.48,0:15:35.82,Default,,0,0,0,,{\b1}MG's original\Nsenior executive, Shand,{\b0}
+Dialogue: 1,0:15:35.86,0:15:39.24,Default,,0,0,0,,{\b1}has stepped down from his roles\Nas both COO and director.{\b0}
+Dialogue: 1,0:15:39.41,0:15:41.20,Default,,0,0,0,,{\b1}Meet the Treeman Corporation,{\b0}
+Dialogue: 1,0:15:41.24,0:15:44.41,Default,,0,0,0,,{\b1}the mogul's new business\Nchock-full of new heroes.{\b0}
+Dialogue: 1,0:15:45.33,0:15:48.00,Default,,0,0,0,,{\b1}FO-MO has revolutionized\Ncommunication.{\b0}
+Dialogue: 1,0:15:48.46,0:15:51.54,Default,,0,0,0,,{\b1}People can showcase their lives\Nwhenever they choose.{\b0}
+Dialogue: 1,0:15:51.92,0:15:53.76,Default,,0,0,0,,{\b1}Thanks to this ease\Nof marketing,{\b0}
+Dialogue: 1,0:15:53.92,0:15:55.88,Default,,0,0,0,,{\b1}the number of heroes\Nis increasing{\b0}
+Dialogue: 1,0:15:55.92,0:15:59.93,Default,,0,0,0,,{\b1}by a gargantuan 14.7% annually.{\b0}
+Dialogue: 1,0:16:00.43,0:16:02.05,Default,,0,0,0,,{\b1}It only makes sense{\b0}
+Dialogue: 1,0:16:02.10,0:16:04.77,Default,,0,0,0,,{\b1}a new wave of hero management\Ncompanies would emerge.{\b0}
+Dialogue: 1,0:16:05.39,0:16:07.77,Default,,0,0,0,,{\b1}Media has changed for good.{\b0}
+Dialogue: 1,0:16:08.10,0:16:10.77,Default,,0,0,0,,{\b1}And these burgeoning businesses\Nhave begun to step away{\b0}
+Dialogue: 1,0:16:10.81,0:16:12.90,Default,,0,0,0,,{\b1}from traditional methods\Nof growth.{\b0}
+Dialogue: 1,0:16:13.23,0:16:14.36,Default,,0,0,0,,{\b1}In this game,{\b0}
+Dialogue: 1,0:16:14.40,0:16:16.40,Default,,0,0,0,,{\b1}the most\Ninnovative player wins.{\b0}
+Dialogue: 1,0:16:16.57,0:16:19.32,Default,,0,0,0,,{\b1}We must see the future\Nthat lies before us{\b0}
+Dialogue: 1,0:16:19.40,0:16:20.66,Default,,0,0,0,,{\b1}and embrace it.{\b0}
+Dialogue: 1,0:16:21.24,0:16:22.78,Default,,0,0,0,,{\b1}[MALE REPORTER 3]\NMr. Zac.{\b0}
+Dialogue: 1,0:16:22.87,0:16:24.49,Default,,0,0,0,,{\b1}What are your thoughts on\NRock moving his investments{\b0}
+Dialogue: 1,0:16:24.53,0:16:26.20,Default,,0,0,0,,{\b1}over from FO-MO to MG?{\b0}
+Dialogue: 1,0:16:26.50,0:16:28.62,Default,,0,0,0,,{\b1}What?\NRock's gone to MG?{\b0}
+Dialogue: 1,0:16:28.66,0:16:30.17,Default,,0,0,0,,{\b1}Whoa.\NI had no idea.{\b0}
+Dialogue: 1,0:16:30.21,0:16:31.58,Default,,0,0,0,,{\b1}Could it have\Nsomething to do with{\b0}
+Dialogue: 1,0:16:31.63,0:16:33.29,Default,,0,0,0,,{\b1}the Matchstick-Blazing\NFire scandal?{\b0}
+Dialogue: 1,0:16:33.34,0:16:34.96,Default,,0,0,0,,{\b1}Did the two of you\Nhave a falling out?{\b0}
+Dialogue: 1,0:16:35.04,0:16:36.97,Default,,0,0,0,,{\b1}What do you have to say\Nto your former partner?{\b0}
+Dialogue: 1,0:16:37.01,0:16:38.30,Default,,0,0,0,,{\b1}To each their own.{\b0}
+Dialogue: 1,0:16:38.34,0:16:40.59,Default,,0,0,0,,{\b1}No bad blood here.\NI hope he succeeds.{\b0}
+Dialogue: 1,0:16:40.80,0:16:42.64,Default,,0,0,0,,{\b1}[ANCHOR 1] Rock has\Nheavily invested in MG,{\b0}
+Dialogue: 1,0:16:42.68,0:16:44.60,Default,,0,0,0,,{\b1}and will assume\Nall operating powers{\b0}
+Dialogue: 1,0:16:44.64,0:16:45.76,Default,,0,0,0,,{\b1}within the company.{\b0}
+Dialogue: 1,0:16:45.81,0:16:47.14,Default,,0,0,0,,{\b1}In the next five years,{\b0}
+Dialogue: 1,0:16:47.18,0:16:49.39,Default,,0,0,0,,{\b1}MG is preparing\Nto create a new legend!{\b0}
+Dialogue: 1,0:16:49.43,0:16:50.56,Default,,0,0,0,,{\b1}[squealing]{\b0}
+Dialogue: 1,0:16:50.60,0:16:52.15,Default,,0,0,0,,{\b1}In other MG news.{\b0}
+Dialogue: 1,0:16:52.44,0:16:53.81,Default,,0,0,0,,{\b1}Their new hero Dragon Boy{\b0}
+Dialogue: 1,0:16:53.86,0:16:55.15,Default,,0,0,0,,{\b1}and his radical fighting style{\b0}
+Dialogue: 1,0:16:55.19,0:16:57.15,Default,,0,0,0,,{\b1}have been the subject\Nof much debate.{\b0}
+Dialogue: 1,0:16:58.03,0:17:00.07,Default,,0,0,0,,{\b1}And for those following\Nyesterday's fire,{\b0}
+Dialogue: 1,0:17:00.11,0:17:01.87,Default,,0,0,0,,{\b1}I'm happy to report a miracle.{\b0}
+Dialogue: 1,0:17:02.07,0:17:04.24,Default,,0,0,0,,{\b1}A brave firefighter\Nsingle-handedly{\b0}
+Dialogue: 1,0:17:04.28,0:17:05.66,Default,,0,0,0,,{\b1}held up a fallen beam{\b0}
+Dialogue: 1,0:17:05.70,0:17:07.41,Default,,0,0,0,,{\b1}and saved a little girl\Nfrom certain doom.{\b0}
+Dialogue: 1,0:17:07.45,0:17:08.75,Default,,0,0,0,,{\b1}[JOHNNY]\NNot cool!{\b0}
+Dialogue: 1,0:17:11.16,0:17:12.42,Default,,0,0,0,,{\b1}Ugh!{\b0}
+Dialogue: 1,0:17:12.54,0:17:13.79,Default,,0,0,0,,{\b1}I was watching that.{\b0}
+Dialogue: 1,0:17:13.84,0:17:16.67,Default,,0,0,0,,{\b1}The remote's not a toy.\NGot it?{\b0}
+Dialogue: 1,0:17:19.59,0:17:20.92,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:17:23.22,0:17:25.93,Default,,0,0,0,,{\b1}[Cyan singing on TV]{\b0}
+Dialogue: 1,0:17:25.97,0:17:27.64,Default,,0,0,0,,{\b1}She's a really good singer.{\b0}
+Dialogue: 1,0:17:27.93,0:17:29.64,Default,,0,0,0,,{\b1}And she's cute, too!{\b0}
+Dialogue: 1,0:17:33.81,0:17:34.98,Default,,0,0,0,,{\b1}Uh...{\b0}
+Dialogue: 1,0:17:35.06,0:17:36.61,Default,,0,0,0,,{\b1}Hello there, Queen.{\b0}
+Dialogue: 1,0:17:36.65,0:17:38.15,Default,,0,0,0,,{\b1}My name's Lucky Cyan.{\b0}
+Dialogue: 1,0:17:38.19,0:17:39.90,Default,,0,0,0,,{\b1}But just Cyan is fine.{\b0}
+Dialogue: 1,0:17:40.49,0:17:43.41,Default,,0,0,0,,{\b1}[JOHNNY] Hey, Cyan!\NYou can call me Little Johnny!{\b0}
+Dialogue: 1,0:17:43.45,0:17:46.20,Default,,0,0,0,,{\b1}[CYAN] Oh, uh, will do!\NNice to meet you!{\b0}
+Dialogue: 1,0:17:46.53,0:17:48.79,Default,,0,0,0,,{\b1}-And this is my son,\NBig Johnny! -Cute!{\b0}
+Dialogue: 1,0:17:48.83,0:17:50.45,Default,,0,0,0,,{\b1}Hey, can I pet him?{\b0}
+Dialogue: 1,0:17:50.75,0:17:52.50,Default,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:17:52.66,0:17:54.42,Default,,0,0,0,,{\b1}He must really like you, too!{\b0}
+Dialogue: 1,0:17:54.46,0:17:56.92,Default,,0,0,0,,{\b1}Oh, yeah!\NSince you booped my kiddo,{\b0}
+Dialogue: 1,0:17:57.00,0:17:58.21,Default,,0,0,0,,{\b1}do we get good luck?{\b0}
+Dialogue: 1,0:17:58.63,0:18:00.51,Default,,0,0,0,,{\b1}That's usually how it goes.{\b0}
+Dialogue: 1,0:18:00.67,0:18:02.17,Default,,0,0,0,,{\b1}But I'm not sure.{\b0}
+Dialogue: 1,0:18:02.26,0:18:03.97,Default,,0,0,0,,{\b1}It works in funny ways.{\b0}
+Dialogue: 1,0:18:04.55,0:18:06.68,Default,,0,0,0,,{\b1}Luck is impossible to measure.{\b0}
+Dialogue: 1,0:18:07.14,0:18:08.51,Default,,0,0,0,,{\b1}It's too subjective.{\b0}
+Dialogue: 1,0:18:08.64,0:18:09.97,Default,,0,0,0,,{\b1}[chuckles nervously]{\b0}
+Dialogue: 1,0:18:10.02,0:18:11.14,Default,,0,0,0,,{\b1}I think so, too.{\b0}
+Dialogue: 1,0:18:11.18,0:18:13.48,Default,,0,0,0,,{\b1}[JOHNNY] Yo.\NYou should use this!{\b0}
+Dialogue: 1,0:18:13.52,0:18:15.40,Default,,0,0,0,,{\b1}The ranking matches\Nare coming up soon!{\b0}
+Dialogue: 1,0:18:15.61,0:18:17.94,Default,,0,0,0,,{\b1}Get Cyan to bless you,\Nso you can win!{\b0}
+Dialogue: 1,0:18:18.69,0:18:20.28,Default,,0,0,0,,{\b1}I'm happy to try.{\b0}
+Dialogue: 1,0:18:20.65,0:18:21.82,Default,,0,0,0,,{\b1}No, thank you.{\b0}
+Dialogue: 1,0:18:21.86,0:18:23.70,Default,,0,0,0,,{\b1}People would say\NI won due to luck.{\b0}
+Dialogue: 1,0:18:24.07,0:18:25.36,Default,,0,0,0,,{\b1}I can't have that.{\b0}
+Dialogue: 1,0:18:25.57,0:18:26.66,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:18:26.82,0:18:29.04,Default,,0,0,0,,{\b1}Little Johnny?\NCan I hold him?{\b0}
+Dialogue: 1,0:18:29.08,0:18:30.74,Default,,0,0,0,,{\b1}[JOHNNY] Sure!\NHere.{\b0}
+Dialogue: 1,0:18:30.79,0:18:32.37,Default,,0,0,0,,{\b1}[Cyan chuckles]{\b0}
+Dialogue: 1,0:18:32.41,0:18:34.08,Default,,0,0,0,,{\b1}-He may look cute right now...\N-[CYAN] He's so soft!{\b0}
+Dialogue: 1,0:18:34.12,0:18:35.88,Default,,0,0,0,,{\b1}...but when he's mad,\Nhe's a total monster, dude!{\b0}
+Dialogue: 1,0:18:35.92,0:18:37.63,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:18:40.80,0:18:42.76,Default,,0,0,0,,{\b1}It's me.\NDo it.{\b0}
+Dialogue: 1,0:18:45.13,0:18:48.01,Default,,0,0,0,,{\b1}I'm not gonna hand over\Nmy title so easily.{\b0}
+Dialogue: 1,0:18:49.26,0:18:51.64,Default,,0,0,0,,{\b1}[COMMENTATOR] The 18th\NHAC Ranking Tournament{\b0}
+Dialogue: 1,0:18:51.68,0:18:53.35,Default,,0,0,0,,{\b1}is about to begin!{\b0}
+Dialogue: 1,0:18:54.27,0:18:55.69,Default,,0,0,0,,{\b1}Our first contestant{\b0}
+Dialogue: 1,0:18:55.73,0:18:58.36,Default,,0,0,0,,{\b1}is a hero famous for her\Ninspiring speeches,{\b0}
+Dialogue: 1,0:18:58.40,0:19:01.98,Default,,0,0,0,,{\b1}who has vowed to\Ncreate a new world order.{\b0}
+Dialogue: 1,0:19:02.19,0:19:04.53,Default,,0,0,0,,{\b1}Queen!{\b0}
+Dialogue: 1,0:19:05.49,0:19:07.87,Default,,0,0,0,,{\b1}[footsteps approaches]{\b0}
+Dialogue: 1,0:19:08.53,0:19:10.83,Default,,0,0,0,,{\b1}[QUEEN]\NHm? Where is Bowa?{\b0}
+Dialogue: 1,0:19:10.87,0:19:12.45,Default,,0,0,0,,{\b1}[COMMENTATOR]\NAnd her opponent,{\b0}
+Dialogue: 1,0:19:12.49,0:19:14.91,Default,,0,0,0,,{\b1}a mysterious contestant\Nwho eked into the top ten{\b0}
+Dialogue: 1,0:19:14.96,0:19:16.50,Default,,0,0,0,,{\b1}right before the matches!{\b0}
+Dialogue: 1,0:19:16.79,0:19:18.54,Default,,0,0,0,,{\b1}His name has\Nyet to be registered{\b0}
+Dialogue: 1,0:19:18.58,0:19:20.38,Default,,0,0,0,,{\b1}-into the hero roster.\N-[coin clanking]{\b0}
+Dialogue: 1,0:19:29.01,0:19:31.10,Default,,0,0,0,,{\b1}[QUEEN]\NBowa lost to this guy?{\b0}
+Dialogue: 1,0:19:31.89,0:19:33.47,Default,,0,0,0,,{\b1}Hmph!{\b0}
+Dialogue: 1,0:19:36.27,0:19:39.61,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:42.73,0:19:44.19,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:19:44.61,0:19:45.86,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:19:45.94,0:19:49.16,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:49.37,0:19:50.74,Default,,0,0,0,,{\b1}[exhales]{\b0}
+Dialogue: 1,0:20:00.92,0:20:02.46,Default,,0,0,0,,{\b1}[QUEEN]\NHe...{\b0}
+Dialogue: 1,0:20:03.34,0:20:04.84,Default,,0,0,0,,{\b1}beat me?{\b0}
+Dialogue: 1,0:20:07.88,0:20:09.39,Default,,0,0,0,,{\b1}Today's top story.{\b0}
+Dialogue: 1,0:20:09.47,0:20:10.43,Default,,0,0,0,,{\b1}The Hero Ranking.{\b0}
+Dialogue: 1,0:20:10.47,0:20:12.30,Default,,0,0,0,,{\b1}A nameless hero has defeated{\b0}
+Dialogue: 1,0:20:12.35,0:20:14.31,Default,,0,0,0,,{\b1}every opponent\Nin a matter of seconds.{\b0}
+Dialogue: 1,0:20:14.64,0:20:16.14,Default,,0,0,0,,{\b1}Who could this man be?{\b0}
+Dialogue: 1,0:20:16.18,0:20:17.52,Default,,0,0,0,,{\b1}And what are his powers?{\b0}
+Dialogue: 1,0:20:17.56,0:20:18.85,Default,,0,0,0,,{\b1}No one knows.{\b0}
+Dialogue: 1,0:20:18.89,0:20:20.02,Default,,0,0,0,,{\b1}The one certainty{\b0}
+Dialogue: 1,0:20:20.06,0:20:22.40,Default,,0,0,0,,{\b1}is that our dark horse\Nis now X.{\b0}
+Dialogue: 1,0:20:22.44,0:20:23.77,Default,,0,0,0,,{\b1}More at 6:00.{\b0}
+Dialogue: 1,0:20:28.90,0:20:30.24,Default,,0,0,0,,{\b1}I grab my chips.{\b0}
+Dialogue: 1,0:20:30.28,0:20:31.87,Default,,0,0,0,,{\b1}I'm ready to watch\Ntwo hot chicks go at it,{\b0}
+Dialogue: 1,0:20:31.91,0:20:33.66,Default,,0,0,0,,{\b1}and then here comes\NJohn Powersuit,{\b0}
+Dialogue: 1,0:20:33.70,0:20:35.70,Default,,0,0,0,,{\b1}throwing cold water\Nall over me!{\b0}
+Dialogue: 1,0:20:35.74,0:20:37.95,Default,,0,0,0,,{\b1}I can't believe this.{\b0}
+Dialogue: 1,0:20:38.16,0:20:39.50,Default,,0,0,0,,{\b1}I am devastated.{\b0}
+Dialogue: 1,0:20:39.54,0:20:41.08,Default,,0,0,0,,{\b1}Sexy Superheroines is off,{\b0}
+Dialogue: 1,0:20:41.13,0:20:44.05,Default,,0,0,0,,{\b1}Queen's made a joke of herself,\Nand that's my job!{\b0}
+Dialogue: 1,0:20:44.09,0:20:46.42,Default,,0,0,0,,{\b1}What if she decides\Nto go into stand up?{\b0}
+Dialogue: 1,0:20:46.46,0:20:48.51,Default,,0,0,0,,{\b1}I would be out on the streets!{\b0}
+Dialogue: 1,0:20:48.80,0:20:50.13,Default,,0,0,0,,{\b1}[exhales]{\b0}
+Dialogue: 1,0:20:52.51,0:20:53.97,Default,,0,0,0,,{\b1}I see.{\b0}
+Dialogue: 1,0:20:54.60,0:20:56.10,Default,,0,0,0,,{\b1}So this is failure.{\b0}
+Dialogue: 1,0:20:56.14,0:20:57.39,Default,,0,0,0,,{\b1}[phone vibrates]{\b0}
+Dialogue: 1,0:20:57.43,0:20:58.77,Default,,0,0,0,,{\b1}[exhales]{\b0}
+Dialogue: 1,0:20:59.27,0:21:01.23,Default,,0,0,0,,{\b1}[phone vibrates]{\b0}
+Dialogue: 1,0:21:04.15,0:21:06.48,Default,,0,0,0,,{\b1}-Talk. What is going on?\N-[MICKY] Calm down,{\b0}
+Dialogue: 1,0:21:06.53,0:21:08.65,Default,,0,0,0,,{\b1}this is worse for me\Nthan it is for you.{\b0}
+Dialogue: 1,0:21:08.69,0:21:10.61,Default,,0,0,0,,{\b1}[LIU] This guy didn't just\Nappear out of thin air!{\b0}
+Dialogue: 1,0:21:10.65,0:21:11.91,Default,,0,0,0,,{\b1}Who the hell is he?{\b0}
+Dialogue: 1,0:21:11.95,0:21:13.74,Default,,0,0,0,,{\b1}[MICKY]\NI haven't the faintest idea.{\b0}
+Dialogue: 1,0:21:13.91,0:21:16.24,Default,,0,0,0,,{\b1}We've searched every last one\Nof the city's records,{\b0}
+Dialogue: 1,0:21:16.28,0:21:17.91,Default,,0,0,0,,{\b1}and haven't found\Na trace of him.{\b0}
+Dialogue: 1,0:21:18.08,0:21:19.08,Default,,0,0,0,,{\b1}He's a ghost.{\b0}
+Dialogue: 1,0:21:19.12,0:21:20.66,Default,,0,0,0,,{\b1}What?\NCome on!{\b0}
+Dialogue: 1,0:21:20.71,0:21:22.75,Default,,0,0,0,,{\b1}Are you trying to tell me\Nthe guy doesn't exist?{\b0}
+Dialogue: 1,0:21:22.96,0:21:24.59,Default,,0,0,0,,{\b1}That is not what I meant.{\b0}
+Dialogue: 1,0:21:25.54,0:21:27.67,Default,,0,0,0,,{\b1}In fact, I'm on my way\Nto meet him.{\b0}
+Dialogue: 1,0:21:28.80,0:21:30.47,Default,,0,0,0,,{\b1}I'm at the top floor now.{\b0}
+Dialogue: 1,0:21:30.63,0:21:32.05,Default,,0,0,0,,{\b1}I'll call you back.{\b0}
+Dialogue: 1,0:21:33.34,0:21:34.76,Default,,0,0,0,,{\b1}Uh! Huh!{\b0}
+Dialogue: 1,0:21:37.39,0:21:39.10,Default,,0,0,0,,{\b1}No signs of life.{\b0}
+Dialogue: 1,0:21:40.98,0:21:42.48,Default,,0,0,0,,{\b1}[COMEDIAN]\NI am devastated.{\b0}
+Dialogue: 1,0:21:42.52,0:21:44.06,Default,,0,0,0,,{\b1}Sexy Superheroines is off,{\b0}
+Dialogue: 1,0:21:44.11,0:21:47.02,Default,,0,0,0,,{\b1}Queen's made a joke of herself,\Nand that's my job!{\b0}
+Dialogue: 1,0:21:47.07,0:21:49.48,Default,,0,0,0,,{\b1}What if she decides\Nto go into stand up?{\b0}
+Dialogue: 1,0:21:49.57,0:21:51.61,Default,,0,0,0,,{\b1}I would be out on the streets!{\b0}
+Dialogue: 1,0:21:51.65,0:21:53.32,Default,,0,0,0,,{\b1}[audience laugh]{\b0}
+Dialogue: 1,0:21:53.40,0:21:54.62,Default,,0,0,0,,{\b1}But it's fine.{\b0}
+Dialogue: 1,0:21:54.66,0:21:57.03,Default,,0,0,0,,{\b1}If I do end up\Nan unemployed loser,{\b0}
+Dialogue: 1,0:21:57.20,0:21:58.66,Default,,0,0,0,,{\b1}I'll just hang with Bowa!{\b0}
+Dialogue: 1,0:21:58.70,0:22:00.54,Default,,0,0,0,,{\b1}We'll both be broke clowns...{\b0}
+Dialogue: 1,0:22:00.58,0:22:02.58,Default,,0,0,0,,{\b1}Enjoy the clicks, you moron.{\b0}
+Dialogue: 1,0:22:02.66,0:22:04.00,Default,,0,0,0,,{\b1}[phone chimes]{\b0}
+Dialogue: 1,0:22:07.88,0:22:09.00,Default,,0,0,0,,{\b1}Of course.{\b0}
+Dialogue: 1,0:22:09.30,0:22:11.01,Default,,0,0,0,,{\b1}She's your daughter!{\b0}
+
+ 

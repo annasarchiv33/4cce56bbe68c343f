@@ -1,0 +1,321 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.69,0:00:10.32,Main,Examinee A,0,0,0,,Hey, look. What's a kid doing \Nat the university entrance exams?
+Dialogue: 0,0:00:10.32,0:00:12.41,Main,Examinee B,0,0,0,,Huh? You're probably mistaken.
+Dialogue: 0,0:00:12.41,0:00:13.42,Main,Other examinees,0,0,0,,Huh?
+Dialogue: 0,0:00:13.42,0:00:14.21,Main,Other examinees,0,0,0,,Eh?
+Dialogue: 0,0:00:37.62,0:00:39.19,Main,Examinee C,0,0,0,,This is so hard...
+Dialogue: 0,0:00:56.67,0:00:57.62,Main,Proctor,0,0,0,,Huh?
+Dialogue: 0,0:00:57.62,0:00:59.82,Main,Proctor,0,0,0,,Um, wh-what are you doing?
+Dialogue: 0,0:01:01.53,0:01:02.71,Main,Queen,0,0,0,,I'm done.
+Dialogue: 0,0:01:03.14,0:01:04.67,Main,Proctor,0,0,0,,What? But—
+Dialogue: 0,0:01:05.31,0:01:07.87,Main,Proctor,0,0,0,,It's only been thirty minutes. Are you—
+Dialogue: 0,0:01:16.76,0:01:18.47,Main,Girl,0,0,0,,She's done already?!
+Dialogue: 0,0:01:22.41,0:01:24.69,Main,Liu Zhen,0,0,0,,You're out so early. How did it go?
+Dialogue: 0,0:01:25.61,0:01:28.66,Main,Queen,0,0,0,,I need to hurry. \NI must finish university in two years.
+Dialogue: 0,0:03:06.25,0:03:11.82,Main,Dean,0,0,0,,Now, let us welcome our valedictorian, \NLiu Yuwei, to present her speech!
+Dialogue: 0,0:03:12.52,0:03:16.73,Main,Dean,0,0,0,,She is the youngest genius \Nin our school's history!
+Dialogue: 0,0:03:29.03,0:03:30.57,Main,Queen,0,0,0,,Good afternoon, everyone.
+Dialogue: 0,0:03:30.57,0:03:34.51,Main,Queen,0,0,0,,The Dean has referred to me as \Nthe youngest genius in the school's history,
+Dialogue: 0,0:03:34.51,0:03:37.08,Main,Queen,0,0,0,,but I don't appreciate that \Nkind of introduction.
+Dialogue: 0,0:03:37.50,0:03:39.93,Main,Queen,0,0,0,,In this world, from the moment we are born,
+Dialogue: 0,0:03:39.93,0:03:42.87,Main,Queen,0,0,0,,we live in order to become \Nsomeone in the eyes of others.
+Dialogue: 0,0:03:42.87,0:03:46.30,Main,Queen,0,0,0,,Trust comes from others, \Nbut above that, it comes from within.
+Dialogue: 0,0:03:46.30,0:03:49.99,Main,Queen,0,0,0,,So the goal that I set for myself, \Nto finish university in two years,
+Dialogue: 0,0:03:49.99,0:03:52.77,Main,Queen,0,0,0,,was not so I would become the \Ngenius that you all refer to.
+Dialogue: 0,0:03:52.77,0:03:54.39,Main,Queen,0,0,0,,It's because I believe...
+Dialogue: 0,0:03:54.39,0:03:56.18,Main,Queen,0,0,0,,that I can become a hero.
+Dialogue: 0,0:03:56.18,0:03:58.35,Main,Queen,0,0,0,,And, ultimately, change this world!
+Dialogue: 0,0:04:03.39,0:04:05.35,Italics,Queen,0,0,0,,And, ultimately, change this world!
+Dialogue: 0,0:04:05.86,0:04:09.35,Main,Man A,0,0,0,,Look! Youngsters really are unreliable!
+Dialogue: 0,0:04:09.35,0:04:13.65,Main,Man B,0,0,0,,Dream on! A young girl like \Nher wants to become X?
+Dialogue: 0,0:04:14.84,0:04:17.12,Main,Man A,0,0,0,,What're you doing? I wasn't done with that!
+Dialogue: 0,0:04:17.12,0:04:20.71,Main,Waitress,0,0,0,,You're telling others to dream on, but I \Nthink you're sitting here daydreaming!
+Dialogue: 0,0:04:20.71,0:04:24.12,Main,Waitress,0,0,0,,Look at you guys, sitting around \Ndoing nothing on a fine afternoon.
+Dialogue: 0,0:04:24.75,0:04:27.37,Main,Waitress,0,0,0,,Hurry up and pay your tab. \NGo work or do whatever you ought to!
+Dialogue: 0,0:04:28.03,0:04:30.84,Italics,Queen,0,0,0,,Twenty-eight years have passed \Nsince the Downfall incident.
+Dialogue: 0,0:04:31.80,0:04:36.11,Italics,Queen,0,0,0,,In those twenty-eight years, though we've all \Nreceived protection from these so-called heroes,
+Dialogue: 0,0:04:36.11,0:04:38.49,Italics,Queen,0,0,0,,we've also been exposed \N to the heroes' conflicts.
+Dialogue: 0,0:04:38.49,0:04:41.08,Italics,Queen,0,0,0,,We've even suffered disasters \Nbrought about by those conflicts.
+Dialogue: 0,0:04:41.96,0:04:45.03,Italics,Queen,0,0,0,,Though the Commission has attempted \Nall manner of regulations,
+Dialogue: 0,0:04:45.03,0:04:47.38,Italics,Queen,0,0,0,,They've amounted to drinking \Npoison to quench thirst.
+Dialogue: 0,0:04:47.38,0:04:51.13,Italics,Queen,0,0,0,,And that is because that which creates \Nheroes is each and every living person,
+Dialogue: 0,0:04:51.13,0:04:54.32,Italics,Queen,0,0,0,,and the will of people cannot be defined.
+Dialogue: 0,0:04:54.89,0:04:58.63,Italics,Queen,0,0,0,,Only through correct guidance can \Nwe truly achieve better order.
+Dialogue: 0,0:04:58.63,0:05:01.75,Italics,Queen,0,0,0,,That is why I want to become X.
+Dialogue: 0,0:05:01.75,0:05:04.79,Italics,Queen,0,0,0,,I believe that I have the \Nability to create order.
+Dialogue: 0,0:05:04.79,0:05:08.21,Italics,Queen,0,0,0,,I also believe that I can use this \Npower to reach for the top.
+Dialogue: 0,0:05:08.21,0:05:11.70,Italics,Queen,0,0,0,,And when that time comes, I will \Noverturn the Trust Value system,
+Dialogue: 0,0:05:11.70,0:05:13.93,Italics,Queen,0,0,0,,and create the world's order anew.
+Dialogue: 0,0:05:13.93,0:05:16.74,Italics,Queen,0,0,0,,Disorder will only bring \Nthe world into chaos.
+Dialogue: 0,0:05:16.74,0:05:21.56,Italics,Queen,0,0,0,,And I will become a hero who \Ncan bring order to the world!
+Dialogue: 0,0:05:21.56,0:05:23.93,Main,Micky,0,0,0,,I didn't think she had the guts to say it.
+Dialogue: 0,0:05:24.89,0:05:26.84,Main,Ken,0,0,0,,Liu Zhen was already a \Nsensitive individual.
+Dialogue: 0,0:05:26.84,0:05:29.61,Main,Ken,0,0,0,,Turns out his daughter is even \Nmore delusional than he is.
+Dialogue: 0,0:05:29.61,0:05:31.89,Main,Micky,0,0,0,,Don't underestimate her words.
+Dialogue: 0,0:05:32.48,0:05:34.92,Main,Micky,0,0,0,,If you ask me, I'd say the \Nmost daring and outspoken
+Dialogue: 0,0:05:34.92,0:05:37.07,Main,Micky,0,0,0,,stir up the most acknowledgment and trouble.
+Dialogue: 0,0:05:38.87,0:05:40.87,Main,Ken,0,0,0,,Sir, you don't mean to—
+Dialogue: 0,0:05:40.87,0:05:42.28,Main,Ken,0,0,0,,Wait, wait.
+Dialogue: 0,0:05:43.60,0:05:45.16,Main,Ken,0,0,0,,Look at the recent data!
+Dialogue: 0,0:05:45.85,0:05:47.93,Main,Ken,0,0,0,,Mr. Matchstick and Ms. Blazing Fire's scandal
+Dialogue: 0,0:05:47.93,0:05:50.04,Main,Ken,0,0,0,,has worsened frictions between men and women.
+Dialogue: 0,0:05:50.04,0:05:52.56,Main,Ken,0,0,0,,To try and make her popular at \Nthis time would be too risky.
+Dialogue: 0,0:05:50.04,0:05:53.21,Sign_Basic,screen,0,0,0,,{\fnArial\b1\fs14\an7\frx20\fry0\fax.2\3c&H9DBB75&\c&HE7F7E0&\shad0\fscx80\pos(154.667,97.333)\frz12.14}Hero Entertainment Magazine
+Dialogue: 0,0:05:50.04,0:05:53.21,Sign_Basic,screen,0,0,0,,{\c&H6A8F87&\fnArial\b1\3c&HB4CBBF&\fs10\shad0\pos(295.333,140)\frz37.67}Scandal Hammer!
+Dialogue: 0,0:05:50.04,0:05:53.21,Sign_Basic,screen,0,0,0,,{\fs6\c&H5A6F8F&\3c&HC8D9B4&\bord1\b1\shad0\frx12\fry0\fax.2\pos(376,193.334)\frz16.35}Currently hunted by Ms. Blazing Fire,
+Dialogue: 0,0:05:50.04,0:05:53.21,Sign_Basic,screen,0,0,0,,{\fs10\c&H5A6F8F&\3c&H42623C&\b1\shad0\frz16.97\frx12\fry0\fax.2\pos(370,252.667)}Hero Mr. Matchstick's {\c&HC3D3AF&}Affair\NCharacter {\c&H858C8D&}Crumbles
+Dialogue: 0,0:05:53.21,0:05:55.58,Main,Micky,0,0,0,,Who said I was focusing only on her?
+Dialogue: 0,0:05:56.31,0:06:01.59,Main,Micky,0,0,0,,What I'm seeing is that she will lead a \Nnew wave of female heroes to rise up.
+Dialogue: 0,0:06:02.05,0:06:05.63,Main,Queen,0,0,0,,X is both a code name for each \None of us regular people
+Dialogue: 0,0:06:06.17,0:06:09.27,Main,Queen,0,0,0,,and a representation of \Nour yearning for limitless possibility.
+Dialogue: 0,0:06:09.58,0:06:13.90,Main,Queen,0,0,0,,One day, it shall become my crown!
+Dialogue: 0,0:06:14.28,0:06:17.33,Main,Focus News anchor A,0,0,0,,Today, a fourteen-year-old girl has \Nattracted the attention of many
+Dialogue: 0,0:06:17.33,0:06:21.46,Main,Focus News anchor A,0,0,0,,by graduating early from \NHAC University with flying colors.
+Dialogue: 0,0:06:21.46,0:06:24.49,Main,Focus News anchor A,0,0,0,,Many are referring to her as Hero Queen.
+Dialogue: 0,0:06:24.82,0:06:27.29,Main,Focus News anchor A,0,0,0,,She has no doubt given all \Nof the female heroes
+Dialogue: 0,0:06:27.29,0:06:29.36,Main,Focus News anchor A,0,0,0,,who've been silent a \Nstrong dose of confidence!
+Dialogue: 0,0:06:29.36,0:06:33.14,Main,Focus News anchor B,0,0,0,,Certainly. From Year 8 until now, \Nfor almost twenty years,
+Dialogue: 0,0:06:33.14,0:06:35.69,Main,Focus News anchor B,0,0,0,,we have not seen a single female \Nhero reach the rank of X.
+Dialogue: 0,0:06:38.34,0:06:41.14,Main,Focus Entertainment News anchor,0,0,0,,The Queen Speech is the \Nhottest topic at the moment!
+Dialogue: 0,0:06:41.14,0:06:43.38,Main,Focus Entertainment News anchor,0,0,0,,DOS has announced that \Nthey've signed her as a hero
+Dialogue: 0,0:06:43.38,0:06:45.68,Main,Focus Entertainment News anchor,0,0,0,,and will support her in her\N dream of becoming a queen.
+Dialogue: 0,0:06:45.68,0:06:50.99,Main,Focus Blog host,0,0,0,,Today, we're honored to have invited DOS's \Nhighest ranking female hero, Bowa, here
+Dialogue: 0,0:06:50.99,0:06:54.73,Main,Focus Blog host,0,0,0,,as our guest to talk about some changes \Nin her life and in things around her.
+Dialogue: 0,0:06:57.42,0:07:00.94,Main,News,0,0,0,,Bowa has always been hailed as the \Nperfect mix of power and beauty,
+Dialogue: 0,0:07:03.41,0:07:08.69,Main,News,0,0,0,,and her words in a recent interview \Nhas garnered her more support.
+Dialogue: 0,0:07:14.67,0:07:16.54,Main,News,0,0,0,,Following the Queen Speech's rise to fame,
+Dialogue: 0,0:07:16.54,0:07:18.27,Main,News,0,0,0,,Bowa's popularity has also risen,
+Dialogue: 0,0:07:18.27,0:07:20.62,Main,News,0,0,0,,and Bowa is now a contender for the top ten!
+Dialogue: 0,0:07:30.15,0:07:31.65,Sign_Basic,Text,0,0,0,,{\an7\fnArial\b1\fs14\c&H9C6883&\bord2\shad0\pos(174.667,168)\frx334\fry356\3c&HF2AFB9&\fax.1}Hero Bowa's\NPopularity {\c&HFBF8F8&}Skyrockets!
+Dialogue: 0,0:07:43.71,0:07:44.59,Main,Little Johnny,0,0,0,,Hmm...
+Dialogue: 0,0:07:46.03,0:07:48.74,Main,Little Johnny,0,0,0,,What's up with all these \Nfemale hero ads now?
+Dialogue: 0,0:07:50.54,0:07:54.27,Main,Little Johnny,0,0,0,,But it feels like there've been more \Nmissions recently. I guess that's good.
+Dialogue: 0,0:07:54.27,0:07:56.21,Main,Little Johnny,0,0,0,,Big Johnny, come watch me beat this level!
+Dialogue: 0,0:07:56.77,0:07:58.84,Italics,News A,0,0,0,,Following the rise of Queen and Bowa,
+Dialogue: 0,0:07:58.84,0:08:02.26,Italics,News A,0,0,0,,more and more ladies are starting \Nto want to become heroes.
+Dialogue: 0,0:08:02.26,0:08:04.77,Italics,News B,0,0,0,,DOS has also successfully changed \Ntheir image as a result,
+Dialogue: 0,0:08:04.77,0:08:07.10,Italics,News B,0,0,0,,firmly leaving behind their \Nprevious conflicts with MG.
+Dialogue: 0,0:08:07.10,0:08:09.43,Italics,News B,0,0,0,,They've once again become the \Ntop hero management company.
+Dialogue: 0,0:08:17.45,0:08:21.07,Main,Tournament commentator,0,0,0,,You are watching us live at the 16th Hero \NAffairs Commission Hero Ranking Tournament!
+Dialogue: 0,0:08:21.07,0:08:26.57,Main,Tournament commentator,0,0,0,,Our challenger this year is a hero whose \Npopularity has been rising non-stop, Bowa!
+Dialogue: 0,0:08:26.57,0:08:32.65,Main,Tournament commentator,0,0,0,,And on the other side, \Nwe have last year's X, Smile!
+Dialogue: 0,0:10:09.42,0:10:11.02,Main,Queen,0,0,0,,Where did you come from, monster?
+Dialogue: 0,0:10:12.85,0:10:14.72,Main,Queen,0,0,0,,Let that girl go.
+Dialogue: 0,0:10:25.69,0:10:26.64,Main,Queen,0,0,0,,Up you go.
+Dialogue: 0,0:10:34.79,0:10:37.93,Main,Tournament commentator,0,0,0,,What a truly spectacular battle!
+Dialogue: 0,0:10:37.93,0:10:41.90,Main,Tournament commentator,0,0,0,,The hero who will receive the \Ntitle of X this year is...
+Dialogue: 0,0:10:41.90,0:10:44.25,Main,Tournament commentator,0,0,0,,Bowa!
+Dialogue: 0,0:10:56.62,0:10:58.97,Main,Ken,0,0,0,,Amazing, boss! Hole in one!
+Dialogue: 0,0:10:58.97,0:11:00.60,Main,Ken,0,0,0,,Did you grasp some new technique, perhaps?
+Dialogue: 0,0:11:02.93,0:11:06.93,Main,Micky,0,0,0,,Sometimes, in order to achieve something, \Nyour determination has to be stronger than your skill.
+Dialogue: 0,0:11:13.24,0:11:15.96,Sign_Basic,Screen,0,0,0,,{\fad(0,175)\an3\fnArial\b1\fax-.2\fs12\c&HEC92AD&\bord0\shad0\pos(527.334,118)}The second {\fs18}Ms. X{\fs12} in history
+Dialogue: 0,0:11:13.24,0:11:20.04,Sign_Basic,Screen,0,0,0,,{\fs12\an1\b1\fnArial\shad0\3c&HE7C8BA&\c&HFEFDF3&\pos(110,145)}The rise of female heroes!
+Dialogue: 0,0:11:13.56,0:11:16.14,Main,Micky,0,0,0,,Congratulations, indeed.
+Dialogue: 0,0:11:16.14,0:11:19.16,Main,Micky,0,0,0,,One fulfilled her wish of entering \Nthe top ten by age eighteen.
+Dialogue: 0,0:11:16.16,0:11:20.50,Default,,0,0,0,,{\fad(500,450)\an3\fnArial\b1\fs18\c&H9DC3BC&\bord0\shad0\pos(538.667,124)}Enters TOP 10
+Dialogue: 0,0:11:19.16,0:11:22.92,Main,Micky,0,0,0,,The other became the second \Nfemale X in history.
+Dialogue: 0,0:11:22.92,0:11:27.34,Main,Micky,0,0,0,,I fought with MG for twenty-odd years.\NI've paid the price of many painful sacrifices.
+Dialogue: 0,0:11:27.34,0:11:30.81,Main,Micky,0,0,0,,Never would I have thought that, \Nin a few short years, I'd surpass them completely.
+Dialogue: 0,0:11:30.81,0:11:34.49,Main,Micky,0,0,0,,This is all thanks to... you.
+Dialogue: 0,0:11:34.49,0:11:36.14,Main,Micky,0,0,0,,You created these miracles.
+Dialogue: 0,0:11:36.48,0:11:38.62,Main,Micky,0,0,0,,Not only did you bring miracles to DOS,
+Dialogue: 0,0:11:38.62,0:11:41.81,Main,Micky,0,0,0,,you've also made girls stronger \Nand more independent.
+Dialogue: 0,0:11:43.32,0:11:47.80,Main,Micky,0,0,0,,Bowa's rise to the top cannot be \Nseparated from your speech back then.
+Dialogue: 0,0:11:47.80,0:11:51.86,Main,Micky,0,0,0,,So, Bowa, you must thank your hero sister.
+Dialogue: 0,0:11:53.72,0:11:57.16,Main,Bowa,0,0,0,,You aren't suggesting that I should pass on \Nthe title of X to her next year, right?
+Dialogue: 0,0:11:57.16,0:11:59.43,Main,Bowa,0,0,0,,I'm sorry. I can't do that.
+Dialogue: 0,0:11:59.43,0:12:02.33,Main,Bowa,0,0,0,,Though the rise of my Trust Value \Nis undoubtedly due to her,
+Dialogue: 0,0:12:02.33,0:12:05.63,Main,Bowa,0,0,0,,I also put in an immense amount of \Neffort to arrive at where I am today.
+Dialogue: 0,0:12:05.63,0:12:09.50,Main,Micky,0,0,0,,Don't forget, you were chosen by {\i1}me{\i0}.
+Dialogue: 0,0:12:09.50,0:12:13.22,Main,Micky,0,0,0,,Obviously I know about the hidden \Nsacrifices that you've made.
+Dialogue: 0,0:12:14.53,0:12:15.68,Main,Queen,0,0,0,,Stop threatening her.
+Dialogue: 0,0:12:16.32,0:12:18.68,Main,Queen,0,0,0,,I don't need someone to \Ngive me the title of X.
+Dialogue: 0,0:12:18.68,0:12:20.35,Main,Queen,0,0,0,,It will naturally be mine one day.
+Dialogue: 0,0:12:22.09,0:12:23.69,Main,Micky,0,0,0,,You misunderstand.
+Dialogue: 0,0:12:23.69,0:12:26.94,Main,Micky,0,0,0,,I'm just worried you guys are going \Nto fight over the top ranking,
+Dialogue: 0,0:12:26.94,0:12:30.15,Main,Micky,0,0,0,,so I'm here to give a gentle \Nreminder to the older hero sister.
+Dialogue: 0,0:12:30.84,0:12:32.64,Main,Queen,0,0,0,,There is but one X in the world.
+Dialogue: 0,0:12:33.34,0:12:36.53,Main,Queen,0,0,0,,Your feigned affection is meaningless here.
+Dialogue: 0,0:12:55.22,0:12:56.01,Main,Bowa,0,0,0,,Stop right there.
+Dialogue: 0,0:12:56.89,0:12:59.17,Main,Bowa,0,0,0,,I don't know what your \Nrelationship is with Micky
+Dialogue: 0,0:12:59.17,0:13:02.89,Main,Bowa,0,0,0,,to have made him spend all of his \Nresources on your crazed speech.
+Dialogue: 0,0:13:03.62,0:13:07.56,Main,Bowa,0,0,0,,But I must warn you—no amount\Nof beautiful words will make you a hero.
+Dialogue: 0,0:13:07.56,0:13:11.45,Main,Queen,0,0,0,,Of course I know that. \NThat's why I must change the status quo.
+Dialogue: 0,0:13:11.45,0:13:13.86,Main,Queen,0,0,0,,If just talking solved problems,
+Dialogue: 0,0:13:13.86,0:13:17.41,Main,Queen,0,0,0,,then I wouldn't have to be \Nhere wasting time with you.
+Dialogue: 0,0:13:19.45,0:13:22.29,Main,Bowa,0,0,0,,Don't think that your efforts \Nare the only ones that matter!
+Dialogue: 0,0:13:24.33,0:13:25.12,Main,Queen,0,0,0,,Stop!
+Dialogue: 0,0:13:32.94,0:13:36.93,Main,Queen,0,0,0,,I already said, I don't want \Nto waste time here with you.
+Dialogue: 0,0:13:36.93,0:13:38.57,Main,Bowa,0,0,0,,Quit it with the act!
+Dialogue: 0,0:13:38.57,0:13:40.05,Main,Bowa,0,0,0,,I'm going to crush you!
+Dialogue: 0,0:13:46.85,0:13:48.45,Main,Little Johnny,0,0,0,,I'm sorry! I'm sorry!
+Dialogue: 0,0:13:48.45,0:13:50.44,Main,Little Johnny,0,0,0,,Big Johnny, stop running! Stop!
+Dialogue: 0,0:13:53.23,0:13:54.40,Main,Bowa,0,0,0,,See you at the ranking matches.
+Dialogue: 0,0:13:56.17,0:13:58.15,Main,Queen,0,0,0,,{\i1}I almost let her overcome my rules.{\i0}
+Dialogue: 0,0:13:58.73,0:14:01.58,Main,Little Johnny,0,0,0,,Hi! Sorry about that!
+Dialogue: 0,0:14:01.58,0:14:03.67,Main,Little Johnny,0,0,0,,I didn't interrupt your \Nconversation, did I?
+Dialogue: 0,0:14:04.84,0:14:08.25,Main,Little Johnny,0,0,0,,It's all your fault, kiddo! \NHurry up and apologize!
+Dialogue: 0,0:14:09.77,0:14:10.55,Main,Queen,0,0,0,,No need.
+Dialogue: 0,0:14:13.42,0:14:14.49,Main,Queen,0,0,0,,{\i1}What's the matter?{\i0}
+Dialogue: 0,0:14:16.23,0:14:19.79,Main,Queen,0,0,0,,{\i1}Why can't I control my body and my eyes?{\i0}
+Dialogue: 0,0:14:20.40,0:14:22.43,Main,Little Johnny,0,0,0,,Hi! I forgot to introduce myself.
+Dialogue: 0,0:14:22.43,0:14:25.67,Main,Little Johnny,0,0,0,,I'm Little Johnny, currently \N15th in the hero rankings.
+Dialogue: 0,0:14:25.67,0:14:28.10,Main,Little Johnny,0,0,0,,You must be the legendary Queen!
+Dialogue: 0,0:14:28.10,0:14:31.03,Main - Top,Little Johnny,0,0,0,,We heard that speech you gave! \NIt was amazing!
+Dialogue: 0,0:14:26.35,0:14:28.10,Main,Queen,0,0,0,,{\i1}How is this happening? {\i0}
+Dialogue: 0,0:14:28.65,0:14:32.02,Main,Queen,0,0,0,,{\i1}Why can't I look away from it?{\i0}
+Dialogue: 0,0:14:32.86,0:14:36.14,Main,Queen,0,0,0,,{\i1}It's just...{\i0}
+Dialogue: 0,0:14:37.42,0:14:38.66,Main,Queen,0,0,0,,{\i1}too cute!{\i0}
+Dialogue: 0,0:14:38.66,0:14:41.63,Main,Little Johnny,0,0,0,,Oh, right! This is Big Johnny! My son!
+Dialogue: 0,0:14:42.49,0:14:43.49,Main,Queen,0,0,0,,Your son?
+Dialogue: 0,0:14:43.49,0:14:46.62,Main,Little Johnny,0,0,0,,Yup! My son. \NDon't be afraid, he doesn't bite.
+Dialogue: 0,0:14:46.62,0:14:47.83,Main,Little Johnny,0,0,0,,You can pet him.
+Dialogue: 0,0:14:52.42,0:14:55.09,Main,Little Johnny,0,0,0,,Hey! That's gross. Rude!
+Dialogue: 0,0:15:01.00,0:15:02.29,Main,Queen,0,0,0,,So soft...
+Dialogue: 0,0:15:03.41,0:15:06.04,Main,Little Johnny,0,0,0,,He is, isn't he? \NLooks like he quite likes you!
+Dialogue: 0,0:15:06.04,0:15:07.38,Main,Little Johnny,0,0,0,,It seems fate \Nbrought us together.
+Dialogue: 0,0:15:07.38,0:15:08.95,Main,Little Johnny,0,0,0,,You wanna come to my floor for a bit?
+Dialogue: 0,0:15:09.48,0:15:10.01,Main,Queen,0,0,0,,Okay.
+Dialogue: 0,0:15:10.01,0:15:11.63,Main,Little Johnny,0,0,0,,All right! Let's go!
+Dialogue: 0,0:15:11.63,0:15:13.65,Main,Little Johnny,0,0,0,,He really does like you.
+Dialogue: 0,0:15:13.65,0:15:15.31,Main,Little Johnny,0,0,0,,You can hold him for a bit, then.
+Dialogue: 0,0:15:15.31,0:15:17.79,Main,Little Johnny,0,0,0,,Hey, did you move into Hero Tower?
+Dialogue: 0,0:15:17.79,0:15:18.44,Main,Queen,0,0,0,,Yes.
+Dialogue: 0,0:15:18.97,0:15:21.62,Main,Little Johnny,0,0,0,,That's great! \NWe're gonna be neighbors, then!
+Dialogue: 0,0:15:21.62,0:15:22.68,Main,Little Johnny,0,0,0,,Drop by often, okay?
+Dialogue: 0,0:15:23.92,0:15:26.44,Main,Focus News anchor A,0,0,0,,Ever since FOMO has allowed \Npeople to socialize in new ways,
+Dialogue: 0,0:15:26.44,0:15:30.64,Main,Focus News anchor A,0,0,0,,DOS has allowed women to have stronger \Nand more independent views,
+Dialogue: 0,0:15:30.64,0:15:33.58,Main,Focus News anchor A,0,0,0,,and now more people\Nmay approach becoming a hero.
+Dialogue: 0,0:15:33.58,0:15:35.51,Italics - Top,Focus News anchor B,0,0,0,,An original senior executive of MG, Shand,
+Dialogue: 0,0:15:35.51,0:15:39.47,Italics - Top,Focus News anchor B,0,0,0,,has recently announced his resignation \Nfrom MG's COO and director positions.
+Dialogue: 0,0:15:39.47,0:15:41.49,Italics - Top,Focus News anchor B,0,0,0,,He has since established the \Nnew Treeman Corporation,
+Dialogue: 0,0:15:41.49,0:15:44.66,Italics - Top,Focus News anchor B,0,0,0,,which focuses on nurturing a whole \Nnew lineup of hero candidates!
+Dialogue: 0,0:15:45.30,0:15:48.69,Main,Shand,0,0,0,,FOMO has provided people with a more \Nconvenient method of communication,
+Dialogue: 0,0:15:48.69,0:15:51.69,Main,Shand,0,0,0,,allowing even regular people to showcase \Nthemselves wherever, whenever.
+Dialogue: 0,0:15:33.58,0:15:45.30,Sign_Basic,Text,0,0,0,,{\an1\fnArial\b1\fs14\pos(60,258)\3c&H808080&\shad0\3a&H40&}MG executive, Shand, resigns and establishes Treeman Corporation
+Dialogue: 0,0:15:33.58,0:15:45.30,Sign_Basic,Text,0,0,0,,{\an1\fs8\fnArial\b1\shad0\3c&H0693BF&\pos(325.333,212.666)}Establishment of Treeman Corporation
+Dialogue: 0,0:15:52.10,0:15:54.01,Main,Shand,0,0,0,,Following the current trends,
+Dialogue: 0,0:15:54.01,0:15:59.34,Main,Shand,0,0,0,,new heroes are rapidly increasing \Nat a rate of 14.7% annually.
+Dialogue: 0,0:15:59.86,0:16:05.58,Main,Shand,0,0,0,,As such, hero management companies, \Nbig and small, are emerging everywhere.
+Dialogue: 0,0:16:05.58,0:16:07.93,Main,Shand,0,0,0,,Facing this media revolution,
+Dialogue: 0,0:16:07.93,0:16:10.33,Main,Shand,0,0,0,,hero business management and expansion
+Dialogue: 0,0:16:10.33,0:16:12.87,Main,Shand,0,0,0,,has also changed from traditional methods.
+Dialogue: 0,0:16:13.31,0:16:17.50,Main,Shand,0,0,0,,We must create an entirely new environment
+Dialogue: 0,0:16:17.50,0:16:21.33,Main,Shand,0,0,0,,for ourselves to welcome this brand-new future.
+Dialogue: 0,0:16:21.33,0:16:24.95,Main,Reporter A,0,0,0,,Mr. Zac, will you share with us your views \Non Mr. Rock giving up of his shares of FOMO
+Dialogue: 0,0:16:24.95,0:16:26.76,Main,Reporter A,0,0,0,,and his subsequent investment into MG?
+Dialogue: 0,0:16:26.76,0:16:30.43,Main,Zac,0,0,0,,Huh? Old Rock's gone to MG? \NWhen did that happen?
+Dialogue: 0,0:16:30.43,0:16:31.87,Main,Reporter B,0,0,0,,Did his sale have anything to do
+Dialogue: 0,0:16:31.87,0:16:33.71,Main,Reporter B,0,0,0,,with Mr. Matchstick and \NMs. Blazing Fire's scandal?
+Dialogue: 0,0:16:33.71,0:16:37.02,Main,Reporter C,0,0,0,,As important business partners, have you \Nguys reached a major disagreement?
+Dialogue: 0,0:16:37.02,0:16:40.69,Main,Zac,0,0,0,,To each their own. \NI hope he will achieve his ideals.
+Dialogue: 0,0:16:40.91,0:16:49.20,Sign_Basic,Screen,0,0,0,,{\fad(1750,0)\pos(92,270)\an1\fnArial\fs14\b1\fax-.1\c&H000000&\3c&HFFFFFF&\shad0}Rock leaves FOMO, takes over MG operations
+Dialogue: 0,0:16:41.00,0:16:42.81,Italics - Top,OBTV,0,0,0,,Rock joins MG with a high profile
+Dialogue: 0,0:16:42.81,0:16:46.62,Italics - Top,OBTV,0,0,0,,and announces that he will assume all \Noperating powers within the company.
+Dialogue: 0,0:16:46.62,0:16:50.59,Italics - Top,OBTV,0,0,0,,We hope that he will create MG's \Nnew myth in the next five years!
+Dialogue: 0,0:16:50.59,0:16:52.93,Italics - Top,OBTV,0,0,0,,The following news is also from MG.
+Dialogue: 0,0:16:52.93,0:16:55.51,Italics - Top,OBTV,0,0,0,,MG's new hero, Dragon Boy, \Nhas been frequently trending.
+Dialogue: 0,0:16:55.51,0:16:58.88,Italics - Top,OBTV,0,0,0,,His perverse and overly radical fighting \Nstyle is receiving heated discussion.
+Dialogue: 0,0:16:58.88,0:17:02.42,Italics - Top,OBTV,0,0,0,,Yesterday's fire in the 41st \Ndistrict ended in a miracle—
+Dialogue: 0,0:17:02.42,0:17:06.19,Italics - Top,OBTV,0,0,0,,a firefighter single-handedly \Nheld up a fallen beam
+Dialogue: 0,0:17:06.19,0:17:08.00,Italics - Top,OBTV,0,0,0,,and saved a little girl \Nfrom the burning building.
+Dialogue: 0,0:17:06.78,0:17:08.00,Main,Little Johnny,0,0,0,,Hey! Big Johnny!
+Dialogue: 0,0:17:12.56,0:17:16.95,Main,Queen,0,0,0,,You mustn't play with the remote while \Nsomeone's watching TV. Got that?
+Dialogue: 0,0:17:26.25,0:17:29.81,Main,Little Johnny,0,0,0,,She's a really good signer. \NAnd she's cute, too!
+Dialogue: 0,0:17:35.29,0:17:36.93,Main,Cyan,0,0,0,,Hello, Queen.
+Dialogue: 0,0:17:36.93,0:17:40.38,Main,Cyan,0,0,0,,Everyone calls me Lucky Cyan. \NYou can just call me Cyan.
+Dialogue: 0,0:17:40.95,0:17:43.53,Main,Little Johnny,0,0,0,,Hi! I'm Little Johnny. \NI'll be in your care!
+Dialogue: 0,0:17:43.53,0:17:46.63,Main,Cyan,0,0,0,,Hello, Little Johnny!
+Dialogue: 0,0:17:47.14,0:17:49.18,Main,Little Johnny,0,0,0,,This is my kid! Big Johnny!
+Dialogue: 0,0:17:47.95,0:17:50.72,Main,Cyan,0,0,0,,So cute! Can I pet him?
+Dialogue: 0,0:17:52.94,0:17:54.71,Main,Little Johnny,0,0,0,,Looks like he really likes you, too!
+Dialogue: 0,0:17:54.71,0:17:58.60,Main,Little Johnny,0,0,0,,Oh, that's right. So if we get touched \Nby you, do we get more good luck?
+Dialogue: 0,0:17:58.60,0:18:02.37,Main,Cyan,0,0,0,,Well, that's what everybody says, \Nbut most of the time,
+Dialogue: 0,0:18:02.37,0:18:04.40,Main,Cyan,0,0,0,,I don't even know if it works.
+Dialogue: 0,0:18:04.70,0:18:07.36,Main,Queen,0,0,0,,Besides, luck has always been dialectical.
+Dialogue: 0,0:18:07.36,0:18:08.99,Main,Queen,0,0,0,,There's no one way to measure it.
+Dialogue: 0,0:18:10.11,0:18:11.28,Main,Cyan,0,0,0,,I think so, too.
+Dialogue: 0,0:18:11.28,0:18:13.94,Main,Little Johnny,0,0,0,,Hey, aren't the ranking matches coming up?
+Dialogue: 0,0:18:13.94,0:18:15.85,Main,Little Johnny,0,0,0,,Get Cyan to bless you!
+Dialogue: 0,0:18:15.85,0:18:17.75,Main,Little Johnny,0,0,0,,You've gotta beat Bowa \Nand take the top rank!
+Dialogue: 0,0:18:18.42,0:18:20.29,Main,Cyan,0,0,0,,Do you... want to try?
+Dialogue: 0,0:18:20.91,0:18:21.88,Main,Queen,0,0,0,,No need.
+Dialogue: 0,0:18:22.17,0:18:25.59,Main,Queen,0,0,0,,When the time comes, I don't want people \Nto say I became X because of "good luck".
+Dialogue: 0,0:18:27.13,0:18:29.45,Main,Cyan,0,0,0,,Little Johnny, can I hold him?
+Dialogue: 0,0:18:29.45,0:18:30.63,Main,Little Johnny,0,0,0,,Yeah! Here!
+Dialogue: 0,0:18:32.41,0:18:33.39,Main,Cyan,0,0,0,,So soft!
+Dialogue: 0,0:18:33.39,0:18:36.39,Main,Little Johnny,0,0,0,,He looks cute now, but no one \Ncan stop him when he's angry!
+Dialogue: 0,0:18:40.94,0:18:43.10,Main,Bowa,0,0,0,,I'll leave the investigation to you.
+Dialogue: 0,0:18:45.29,0:18:48.10,Main,Bowa,0,0,0,,{\i1}I'm not going to hand over the \Ntitle of X just like that.{\i0}
+Dialogue: 0,0:18:49.57,0:18:54.70,Main,Tournament commentator,0,0,0,,The 18th HAC Hero Ranking \NTournament is about to begin!
+Dialogue: 0,0:18:54.99,0:18:58.01,Main,Tournament commentator,0,0,0,,The first contestant is the hero \Nwho's had legendary experiences
+Dialogue: 0,0:18:58.01,0:19:03.03,Main,Tournament commentator,0,0,0,,and who's vowed to create a new \Norder for this world—Queen!
+Dialogue: 0,0:19:09.92,0:19:11.10,Main,Queen,0,0,0,,{\i1}What? Why isn't it Bowa?{\i0}
+Dialogue: 0,0:19:11.10,0:19:13.55,Main,Tournament commentator,0,0,0,,And on the other side, \Na contestant who barely made it
+Dialogue: 0,0:19:13.55,0:19:16.76,Main,Tournament commentator,0,0,0,,into the top 10 right before the ranking \Nmatches, a dark horse passerby.
+Dialogue: 0,0:19:16.76,0:19:20.88,Main,Tournament commentator,0,0,0,,His name has yet to be registered \Ninto the HAC hero roster.
+Dialogue: 0,0:19:29.19,0:19:31.32,Main,Queen,0,0,0,,{\i1}Bowa lost to this guy?{\i0}
+Dialogue: 0,0:20:01.14,0:20:04.73,Main,Queen,0,0,0,,{\i1}What... just happened?{\i0}
+Dialogue: 0,0:20:08.11,0:20:18.41,Sign_Basic,Text,0,0,0,,{\fad(0,0)\an1\fnArial\fs10\b1\fax-.1\c&HFBFCF2&\3c&HCABAA6&\shad0\pos(126,225)}A Hero Ranking Tournament Dark Horse Appears!
+Dialogue: 0,0:20:08.11,0:20:09.51,Italics - Top,OBTV,0,0,0,,Absolutely shocking!
+Dialogue: 0,0:20:09.51,0:20:14.78,Italics - Top,OBTV,0,0,0,,This year's biggest dark horse defeated\Neach opponent in nearly an instant.
+Dialogue: 0,0:20:14.78,0:20:19.01,Italics - Top,OBTV,0,0,0,,Just who is he? And what are his powers? \NNobody has any information on him.
+Dialogue: 0,0:20:19.01,0:20:23.21,Italics - Top,OBTV,0,0,0,,The only thing we do know is \Nthat he's already become X!
+Dialogue: 0,0:20:28.96,0:20:32.25,Italics - Top,TV Comedian,0,0,0,,That day, I sat there with \Nmy chips and soda,
+Dialogue: 0,0:20:32.25,0:20:34.49,Italics - Top,TV Comedian,0,0,0,,getting ready to watch an epic \Nimperial harem showdown.
+Dialogue: 0,0:20:34.49,0:20:38.55,Italics - Top,TV Comedian,0,0,0,,But then the channel flipped, and suddenly, \NI was watching a power-CEO drama.
+Dialogue: 0,0:20:38.55,0:20:40.90,Italics - Top,TV Comedian,0,0,0,,So what I'm saying is that \Nthere is one person
+Dialogue: 0,0:20:40.90,0:20:42.82,Italics - Top,TV Comedian,0,0,0,,who's the most concerned about Queen's loss.
+Dialogue: 0,0:20:42.82,0:20:44.25,Italics - Top,TV Comedian,0,0,0,,And that's me.
+Dialogue: 0,0:20:44.25,0:20:46.59,Italics - Top,TV Comedian,0,0,0,,'Cause what if she quits\Nand becomes a stand-up comedian?
+Dialogue: 0,0:20:46.59,0:20:48.48,Italics - Top,TV Comedian,0,0,0,,I'll be out of a job!
+Dialogue: 0,0:20:52.92,0:20:56.07,Main,Queen,0,0,0,,So... this is failure.
+Dialogue: 0,0:21:02.13,0:21:04.00,Sign_Basic,Text,0,0,0,,{\fs8\shad0\bord0\frz331.6\pos(374,116.667)}Micky
+Dialogue: 0,0:21:04.40,0:21:06.07,Main,Liu Zhen,0,0,0,,Hey, what's this all about?
+Dialogue: 0,0:21:06.07,0:21:08.63,Italics,Micky,0,0,0,,Calm down. I'm more worried than you are.
+Dialogue: 0,0:21:08.63,0:21:12.46,Main,Liu Zhen,0,0,0,,Who is this guy? \NHow'd he come out of nowhere?!
+Dialogue: 0,0:21:12.46,0:21:15.53,Italics,Micky,0,0,0,,I looked into it. Not a single clue.
+Dialogue: 0,0:21:15.53,0:21:19.49,Italics,Micky,0,0,0,,His image during the tournament just doesn't \Nexist in the city's information systems.
+Dialogue: 0,0:21:19.49,0:21:22.77,Main,Liu Zhen,0,0,0,,So you're saying... \Nthis guy doesn't even exist?
+Dialogue: 0,0:21:22.77,0:21:25.21,Main,Micky,0,0,0,,That's not what I meant.
+Dialogue: 0,0:21:25.79,0:21:28.07,Main,Micky,0,0,0,,I'm going to meet him right now.
+Dialogue: 0,0:21:28.98,0:21:32.18,Main,Micky,0,0,0,,I'm at the top floor of Hero Tower. \NI'll call you back later.
+Dialogue: 0,0:21:35.20,0:21:37.05,Main,Micky,0,0,0,,Now what's the deal with this...?
+Dialogue: 0,0:21:41.81,0:21:44.16,Italics,TV Comedian,0,0,0,,So what I'm saying is that \Nthere is one person
+Dialogue: 0,0:21:44.16,0:21:46.06,Italics,TV Comedian,0,0,0,,who's the most concerned about Queen's loss.
+Dialogue: 0,0:21:46.06,0:21:47.68,Italics,TV Comedian,0,0,0,,And that's me.
+Dialogue: 0,0:21:47.68,0:21:49.89,Italics,TV Comedian,0,0,0,,'Cause what if she quits\Nand becomes a stand-up comedian?
+Dialogue: 0,0:21:49.89,0:21:51.75,Italics,TV Comedian,0,0,0,,I'll be out of a job!
+Dialogue: 0,0:21:53.53,0:21:57.28,Italics,TV Comedian,0,0,0,,Oh, actually, there's probably just \None person more concerned than me.
+Dialogue: 0,0:21:57.28,0:21:58.38,Italics,TV Comedian,0,0,0,,And that's gotta be Bowa.
+Dialogue: 0,0:21:58.69,0:22:01.04,Italics,TV Comedian,0,0,0,,Because we only need \None person for stand-up comedy.
+Dialogue: 0,0:22:01.04,0:22:03.14,Main,Bowa,0,0,0,,These click-chasing clowns!
+Dialogue: 0,0:22:03.10,0:22:04.93,Sign_Basic,Text,0,0,0,,{\an7\fs10\shad0\3c&H928A7E&\pos(262.667,105.333)\frz351.5}I found the info you requested...
+Dialogue: 0,0:22:07.99,0:22:11.02,Main,Bowa,0,0,0,,So... she's your daughter!
+
+ 
